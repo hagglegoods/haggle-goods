@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>haggle goods</title>
+  <link rel="stylesheet" href="assets/store.css?v=1" />
+</head>
+<body>
+  <div class="hg-announcement">
+    <span>shipping only · tracked checkout via PayPal</span>
+  </div>
+
+  <header class="hg-header">
+    <div class="hg-head-inner">
+      <div style="justify-self:start;">
+        <button id="hg-open-menu" type="button" class="hg-btn-outline" style="padding:7px 12px;font-size:12.5px;" aria-label="Open menu">Menu</button>
+      </div>
+      <button type="button" class="hg-logo-btn" data-nav="home" aria-label="haggle goods home">
+        <span class="hg-logo-ring"><img src="https://charger.hagglegoods.store/haggle-goods-logo.png" alt="haggle goods" /></span>
+        <span class="hg-brand-word">haggle goods</span>
+      </button>
+      <div class="hg-head-actions">
+        <button id="hg-open-cart" type="button" class="hg-box-btn" aria-label="Open cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="hg-cart-dot" data-cart-count>0</span>
+        </button>
+        <button id="hg-ask-btn" type="button" class="hg-ask-pill">Ask Haggle</button>
+      </div>
+    </div>
+    <div class="hg-search-band">
+      <form id="hg-search-form" class="hg-search-form">
+        <input id="hg-search-input" type="search" class="hg-search-input" placeholder="Search products, brands, or SKUs…" />
+        <button type="submit" class="hg-btn-green" style="padding:9px 18px;">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main id="hg-main" class="hg-container"></main>
+
+  <footer class="hg-footer">
+    <div class="hg-footer-inner">
+      <div class="hg-footer-links">
+        <button type="button" data-nav="home">Home</button>
+        <button type="button" data-nav="catalog">All products</button>
+        <button type="button" data-nav="collections">Collections</button>
+        <button type="button" data-nav="cities">Shop by city</button>
+        <a data-formelle data-formelle-cat="General Inquiry" href="https://formelle.appyss.store/?form=7dbc9775-7ade-4d13-9f1e-6f53e2d4915e">Contact Us</a>
+        <a href="https://youtube.com/@hagglegoods" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+      <div style="font-size:12px;color:#4e6056;">Shipping only · 14-day return window · Customer support via contact form</div>
+      <div class="hg-copy">© Powered by haggle goods.</div>
+    </div>
+  </footer>
+
+  <!-- Mobile bottom dock -->
+  <nav class="hg-dock" aria-label="Mobile navigation">
+    <button type="button" data-nav="home" class="active"><span>Home</span></button>
+    <button type="button" onclick="document.getElementById('hg-open-menu').click()"><span>Menu</span></button>
+    <button type="button" data-nav="likes"><span>Likes</span></button>
+    <button type="button" data-nav="cities"><span>Cities</span></button>
+    <button type="button" id="hg-dock-cart"><span>Cart</span></button>
+  </nav>
+
+  <!-- Menu drawer -->
+  <div id="hg-menu-drawer" class="hg-backdrop left">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h2>haggle goods</h2>
+        <button type="button" class="drawer-close" data-close-drawer aria-label="Close menu">×</button>
+      </div>
+      <div class="drawer-body" style="display:flex;flex-direction:column;gap:8px;">
+        <button type="button" class="hg-btn-green" data-nav="catalog">All products</button>
+        <button type="button" class="hg-btn-outline" data-nav="collections">All collections</button>
+        <button type="button" class="hg-btn-outline" data-nav="cities">Shop by city (28)</button>
+        <button type="button" class="hg-btn-outline" data-nav="likes">Saved likes</button>
+        <a class="hg-btn-outline" data-formelle data-formelle-cat="General Inquiry" href="https://formelle.appyss.store/?form=7dbc9775-7ade-4d13-9f1e-6f53e2d4915e">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart drawer (PayPal Business Live JS SDK renders inside #paypal-sdk-buttons) -->
+  <div id="hg-cart-drawer" class="hg-backdrop">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h2>Your cart</h2>
+        <button type="button" class="drawer-close" data-close-drawer aria-label="Close cart">×</button>
+      </div>
+      <div id="hg-cart-body" class="drawer-body"></div>
+      <div id="hg-cart-footer" class="drawer-footer hidden">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <span style="font-size:14px;font-weight:700;color:#4e6056;">Subtotal</span>
+          <span id="hg-cart-subtotal" style="font-size:18px;font-weight:800;color:#103829;">$0.00</span>
+        </div>
+        <div style="font-size:11.5px;color:#4e6056;margin-bottom:10px;">Shipping address collected securely by PayPal. Shipping only.</div>
+        <div id="paypal-sdk-buttons"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product detail modal -->
+  <div id="hg-product-modal" class="hg-modal-backdrop">
+    <div id="hg-product-modal-content" class="hg-modal"></div>
+  </div>
+
+  <!-- Ask Haggle modal -->
+  <div id="hg-ask-modal" class="hg-modal-backdrop">
+    <div class="hg-modal" style="max-width:460px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h2 style="margin:0;font-size:18px;color:#152019;">Ask Haggle</h2>
+        <button type="button" data-close-drawer style="border:0;background:#f3f8f4;color:#103829;width:32px;height:32px;border-radius:999px;font-size:20px;">×</button>
+      </div>
+      <form id="hg-ask-form" style="display:flex;gap:8px;margin-bottom:12px;">
+        <input id="hg-ask-input" type="search" class="hg-search-input" placeholder="What are you looking for?" />
+        <button type="submit" class="hg-btn-green">Find</button>
+      </form>
+      <a class="hg-btn-outline" style="width:100%;" data-formelle data-formelle-item="Ask Haggle Inquiry" data-formelle-cat="General Inquiry" href="https://formelle.appyss.store/?form=7dbc9775-7ade-4d13-9f1e-6f53e2d4915e">Send a message via Contact Us</a>
+    </div>
+  </div>
+
+  <div id="hg-toast" class="hg-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/store.js?v=1"></script>
+</body>
+</html>

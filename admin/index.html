@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>haggle goods — owner admin</title>
+  <link rel="stylesheet" href="../assets/store.css?v=1" />
+  <style>
+    .adm-wrap { max-width: 1100px; margin: 0 auto; padding: 18px 14px 60px; }
+    .adm-card { background: #fff; border: 1px solid #d4e4d9; border-radius: 16px; padding: 18px; margin-bottom: 16px; }
+    .adm-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .adm-input { width: 100%; border: 1px solid #c9d9ce; border-radius: 10px; padding: 9px 12px; font-size: 13.5px; }
+    .adm-prod { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid #e6ece8; border-radius: 12px; margin-bottom: 8px; }
+    .adm-prod img { width: 46px; height: 46px; border-radius: 8px; object-fit: contain; background: #f6f7f2; flex-shrink: 0; }
+    @media (min-width: 720px) { .adm-row.two { grid-template-columns: 1fr 1fr; } .adm-row.three { grid-template-columns: 1fr 1fr 1fr; } }
+  </style>
+</head>
+<body style="background:#f8faf8;">
+  <div class="hg-announcement">
+    <span>haggle goods — owner admin ($0 static dashboard)</span>
+  </div>
+  <div class="adm-wrap">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;">
+      <div>
+        <h1 class="hg-serif" style="margin:0;font-size:32px;color:#152019;">haggle goods owner admin</h1>
+        <div id="adm-stats" style="font-size:13px;color:#4e6056;margin-top:4px;">Loading live catalog.json…</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <a href="../" class="hg-btn-outline">View storefront</a>
+        <a href="https://www.paypal.com/businessmanage/" target="_blank" rel="noopener noreferrer" class="hg-btn-outline">PayPal Business</a>
+        <a href="https://formelle.appyss.store/?form=7dbc9775-7ade-4d13-9f1e-6f53e2d4915e" target="_blank" rel="noopener noreferrer" class="hg-btn-outline">Formelle</a>
+        <a href="https://github.com/hagglegoods" target="_blank" rel="noopener noreferrer" class="hg-btn-outline">GitHub</a>
+      </div>
+    </div>
+
+    <div class="adm-card">
+      <h2 style="margin:0 0 8px;font-size:16px;color:#152019;">Optional GitHub Direct Push (browser-only token)</h2>
+      <p style="margin:0 0 10px;font-size:12.5px;color:#4e6056;">Paste a Fine-Grained GitHub Token (Contents: Read &amp; Write on this repo only) to push <code>catalog.json</code> straight to <code>main</code> with zero terminal scripts. Kept only in your browser — never committed to GitHub.</p>
+      <div class="adm-row three">
+        <input id="gh-repo" class="adm-input" placeholder="hagglegoods/haggle-goods" value="hagglegoods/haggle-goods" />
+        <input id="gh-branch" class="adm-input" placeholder="main" value="main" />
+        <input id="gh-token" type="password" class="adm-input" placeholder="github_pat_… (browser-only)" />
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">
+        <button id="gh-push-btn" type="button" class="hg-btn-green">Push catalog.json to GitHub</button>
+        <button id="dl-json-btn" type="button" class="hg-btn-outline">Download catalog.json</button>
+      </div>
+      <div id="gh-status" style="font-size:12px;color:#103829;margin-top:8px;"></div>
+    </div>
+
+    <div class="adm-card">
+      <h2 style="margin:0 0 10px;font-size:16px;color:#152019;">Add / Edit Product</h2>
+      <form id="adm-form" class="adm-row">
+        <div class="adm-row two">
+          <input id="p-title" class="adm-input" required placeholder="Product title" />
+          <input id="p-handle" class="adm-input" required placeholder="product-handle-url" />
+        </div>
+        <div class="adm-row three">
+          <input id="p-price" type="number" step="0.01" min="0.01" class="adm-input" required placeholder="Price (USD)" />
+          <input id="p-category" class="adm-input" placeholder="Category (e.g. Electronics)" />
+          <select id="p-status" class="adm-input">
+            <option value="active">active</option>
+            <option value="unlisted">unlisted (hidden)</option>
+            <option value="draft">draft</option>
+          </select>
+        </div>
+        <input id="p-image" type="url" class="adm-input" placeholder="Real product image HTTPS URL" />
+        <textarea id="p-desc" class="adm-input" rows="2" placeholder="Description"></textarea>
+        <div style="display:flex;gap:8px;">
+          <button type="submit" class="hg-btn-green">Save product to catalog</button>
+          <button id="p-reset" type="button" class="hg-btn-outline">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="adm-card">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+        <h2 style="margin:0;font-size:16px;color:#152019;">Products</h2>
+        <input id="adm-search" type="search" class="adm-input" style="max-width:300px;" placeholder="Search handle, title, SKU…" />
+      </div>
+      <div id="adm-list"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let catalog = { brand: 'haggle goods', version: 1, products: [], collections: [], collectionMap: {} };
+      const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+      function renderStats() {
+        const active = catalog.products.filter(p => p.status === 'active').length;
+        document.getElementById('adm-stats').textContent =
+          `${catalog.products.length.toLocaleString()} products (${active.toLocaleString()} active) · ${catalog.collections.length} collections`;
+      }
+
+      function renderList() {
+        const q = (document.getElementById('adm-search').value || '').trim().toLowerCase();
+        const items = catalog.products.filter(p => !q || (p.title || '').toLowerCase().includes(q) || (p.handle || '').toLowerCase().includes(q)).slice(0, 40);
+        document.getElementById('adm-list').innerHTML = items.map(p => {
+          const price = ((p.minPriceCents || 0) / 100).toFixed(2);
+          const img = (p.images && p.images[0]) || 'https://charger.hagglegoods.store/haggle-goods-logo.png';
+          return `<div class="adm-prod">
+            <img src="${esc(img)}" alt="" loading="lazy" />
+            <div style="flex:1;min-width:0;">
+              <div style="font-size:13px;font-weight:700;color:#152019;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(p.title)}</div>
+              <div style="font-size:11.5px;color:#4e6056;">${esc(p.status)} · $${price} · /${esc(p.handle)}</div>
+            </div>
+            <button type="button" class="hg-btn-outline" style="padding:5px 10px;font-size:11.5px;" data-toggle="${esc(p.handle)}">${p.status === 'active' ? 'Hide' : 'Show'}</button>
+            <button type="button" class="hg-btn-outline" style="padding:5px 10px;font-size:11.5px;" data-edit="${esc(p.handle)}">Edit</button>
+          </div>`;
+        }).join('');
+
+        document.querySelectorAll('[data-toggle]').forEach(b => b.addEventListener('click', () => {
+          const p = catalog.products.find(x => x.handle === b.dataset.toggle);
+          if (!p) return;
+          p.status = p.status === 'active' ? 'unlisted' : 'active';
+          renderStats(); renderList();
+        }));
+        document.querySelectorAll('[data-edit]').forEach(b => b.addEventListener('click', () => {
+          const p = catalog.products.find(x => x.handle === b.dataset.edit);
+          if (!p) return;
+          document.getElementById('p-title').value = p.title || '';
+          document.getElementById('p-handle').value = p.handle || '';
+          document.getElementById('p-price').value = ((p.minPriceCents || 0) / 100).toFixed(2);
+          document.getElementById('p-category').value = p.category || '';
+          document.getElementById('p-status').value = p.status || 'active';
+          document.getElementById('p-image').value = (p.images && p.images[0]) || '';
+          document.getElementById('p-desc').value = p.description || '';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }));
+      }
+
+      document.getElementById('adm-form').addEventListener('submit', e => {
+        e.preventDefault();
+        const handle = document.getElementById('p-handle').value.trim().toLowerCase();
+        const cents = Math.round(parseFloat(document.getElementById('p-price').value) * 100);
+        const existing = catalog.products.find(x => x.handle === handle);
+        const img = document.getElementById('p-image').value.trim();
+        const obj = {
+          handle,
+          title: document.getElementById('p-title').value.trim(),
+          vendor: 'haggle goods',
+          category: document.getElementById('p-category').value.trim() || 'Home & Living',
+          status: document.getElementById('p-status').value,
+          published: document.getElementById('p-status').value === 'active',
+          tags: existing ? existing.tags : [],
+          description: document.getElementById('p-desc').value.trim(),
+          images: img ? [img] : (existing ? existing.images : []),
+          variants: [{ title: 'Default Title', priceCents: cents, price: (cents / 100).toFixed(2) }],
+          minPriceCents: cents
+        };
+        if (existing) Object.assign(existing, obj);
+        else catalog.products.unshift(obj);
+        renderStats(); renderList();
+        document.getElementById('gh-status').textContent = `Saved “${obj.title}” in browser memory. Click Push or Download to publish.`;
+      });
+
+      document.getElementById('p-reset').addEventListener('click', () => document.getElementById('adm-form').reset());
+      document.getElementById('adm-search').addEventListener('input', renderList);
+      document.getElementById('dl-json-btn').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(catalog)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'catalog.json';
+        a.click();
+      });
+
+      document.getElementById('gh-push-btn').addEventListener('click', async () => {
+        const repo = document.getElementById('gh-repo').value.trim();
+        const branch = document.getElementById('gh-branch').value.trim() || 'main';
+        const token = document.getElementById('gh-token').value.trim();
+        const st = document.getElementById('gh-status');
+        if (!token) { st.textContent = 'Paste a Fine-Grained GitHub Token first, or use Download catalog.json.'; return; }
+        st.textContent = 'Reading current SHA from GitHub…';
+        try {
+          const url = `https://api.github.com/repos/${repo}/contents/catalog.json?ref=${encodeURIComponent(branch)}`;
+          const headers = { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' };
+          let sha;
+          const getRes = await fetch(url, { headers });
+          if (getRes.ok) { const j = await getRes.json(); sha = j.sha; }
+          const bodyBytes = new TextEncoder().encode(JSON.stringify(catalog));
+          let bin = '';
+          for (let i = 0; i < bodyBytes.length; i++) bin += String.fromCharCode(bodyBytes[i]);
+          const putRes = await fetch(`https://api.github.com/repos/${repo}/contents/catalog.json`, {
+            method: 'PUT',
+            headers: { ...headers, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: 'Update catalog.json via haggle goods owner admin', content: btoa(bin), branch, ...(sha ? { sha } : {}) })
+          });
+          st.textContent = putRes.ok ? 'Pushed catalog.json to GitHub Pages successfully.' : `GitHub API error (${putRes.status}). Check repo name and token permissions.`;
+        } catch (err) {
+          st.textContent = 'Push failed: ' + err.message;
+        }
+      });
+
+      fetch('../catalog.json?v=1').then(r => r.json()).then(d => {
+        catalog = d; renderStats(); renderList();
+      }).catch(() => {
+        document.getElementById('adm-stats').textContent = 'Could not load ../catalog.json (upload catalog.json alongside /admin/).';
+      });
+    })();
+  </script>
+</body>
+</html>
