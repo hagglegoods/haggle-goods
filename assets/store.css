@@ -535,24 +535,29 @@ button { cursor: pointer; }
   right: 0;
   z-index: 45;
   background: rgba(255, 255, 255, 0.98);
-  border-top: 1px solid var(--hg-border-soft);
+  border-top: 1px solid var(--hg-border);
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  padding: 6px 4px max(8px, env(safe-area-inset-bottom));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  min-height: 54px;
+  padding: 6px 4px max(10px, env(safe-area-inset-bottom));
 }
 .hg-dock button {
   background: none;
   border: 0;
-  padding: 4px 2px;
+  min-height: 44px;
+  padding: 10px 4px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
-  font-size: 10.5px;
+  justify-content: center;
+  gap: 4px;
+  font-size: 13.5px;
+  line-height: 1.2;
   font-weight: 600;
-  color: var(--hg-muted);
+  color: var(--hg-head);
+  white-space: nowrap;
 }
-.hg-dock button.active { color: var(--hg-green); font-weight: 800; }
+.hg-dock button.active { color: var(--hg-green); font-weight: 700; }
 
 /* Toast */
 .hg-toast {
