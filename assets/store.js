@@ -622,7 +622,7 @@
 
       if (state.route === 'city-houston') {
       const submitUrl = HG_CONFIG.formelleBaseUrl + '?form=' + encodeURIComponent(HG_CONFIG.formelleFormId) + '&topic=City+Guide+Submission';
-      main.innerHTML = 
+      main.innerHTML = `
         <div class="hg-guide">
           <div class="hg-guide-top">
             <button type="button" class="hg-btn-outline" data-go-cities>← All cities</button>
