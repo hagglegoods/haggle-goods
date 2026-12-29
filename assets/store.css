@@ -592,3 +592,215 @@ button { cursor: pointer; }
   .hg-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .hg-col-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* Centered City Guide (Houston, TX) */
+.hg-guide {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 4px 4px 28px;
+}
+.hg-guide-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.hg-guide-hero {
+  text-align: center;
+  background: linear-gradient(180deg, #f1faf4 0%, #ffffff 100%);
+  border: 1px solid #cce4d3;
+  border-radius: 22px;
+  padding: 28px 20px;
+  box-shadow: 0 8px 24px rgba(16, 56, 41, 0.06);
+  margin-bottom: 24px;
+}
+.hg-guide-kicker {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--hg-green);
+  background: #e1f4e7;
+  border: 1px solid #cce4d3;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.hg-guide-hero h1,
+.hg-guide-hero h2 {
+  margin: 0 0 10px;
+  font-size: clamp(24px, 5vw, 32px);
+  line-height: 1.15;
+  color: var(--hg-head);
+}
+.hg-guide-intro {
+  max-width: 600px;
+  margin: 0 auto 10px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--hg-ink);
+}
+.hg-guide-sub {
+  max-width: 580px;
+  margin: 0 auto 20px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--hg-muted);
+}
+.hg-guide-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media (min-width: 520px) {
+  .hg-guide-actions { flex-direction: row; flex-wrap: wrap; gap: 14px; }
+}
+.hg-guide-sec-title {
+  text-align: center;
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--hg-head);
+}
+.hg-guide-list {
+  display: grid;
+  gap: 12px;
+}
+.hg-guide-cat {
+  background: #fff;
+  border: 1px solid var(--hg-border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.hg-guide-cat:hover { border-color: #9dc8aa; }
+.hg-guide-cat[open] {
+  border-color: var(--hg-green);
+  box-shadow: 0 6px 18px rgba(16, 56, 41, 0.07);
+}
+.hg-guide-cat summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--hg-head);
+  min-height: 54px;
+}
+.hg-guide-cat summary::-webkit-details-marker { display: none; }
+.hg-guide-cat summary::after {
+  content: '+';
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--hg-tint);
+  color: var(--hg-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+.hg-guide-cat[open] summary::after {
+  content: '−';
+  background: var(--hg-green);
+  color: #fff;
+}
+.hg-guide-body {
+  padding: 0 18px 18px;
+  border-top: 1px solid var(--hg-border-soft);
+  color: var(--hg-ink);
+  font-size: 14.5px;
+  line-height: 1.55;
+  text-align: center;
+}
+.hg-guide-body p { margin: 14px auto 0; max-width: 600px; }
+.hg-guide-body ul {
+  margin: 12px auto 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.hg-guide-body li {
+  background: var(--hg-tint);
+  border: 1px solid var(--hg-border);
+  color: var(--hg-green);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.hg-biz-card {
+  margin: 16px auto 0;
+  max-width: 440px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbf8 100%);
+  border: 1px solid #cce4d3;
+  border-radius: 20px;
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(16, 56, 41, 0.07);
+}
+.hg-biz-logo {
+  display: block;
+  width: 100%;
+  max-width: 190px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--hg-border);
+  border-radius: 999px;
+  padding: 12px;
+  margin: 0 auto 16px;
+  box-shadow: 0 4px 14px rgba(16, 56, 41, 0.08);
+}
+.hg-biz-card h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--hg-head);
+}
+.hg-biz-desc {
+  margin: 0 auto 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--hg-ink);
+}
+.hg-biz-addr {
+  margin: 0 auto 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--hg-muted);
+}
+.hg-guide-foot {
+  margin: 24px auto 0;
+  padding: 16px 18px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--hg-muted);
+  background: var(--hg-warm);
+  border: 1px solid var(--hg-border-soft);
+  border-radius: 16px;
+}
+.hg-featured-city-banner {
+  max-width: 760px;
+  margin: 0 auto 18px;
+  text-align: center;
+  background: linear-gradient(180deg, #f1faf4 0%, #ffffff 100%);
+  border: 1px solid #cce4d3;
+  border-radius: 18px;
+  padding: 18px 16px;
+}
