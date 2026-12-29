@@ -917,7 +917,49 @@
     renderCartDrawer();
     renderView();
   }
+  // PWA 1-tap Install (beforeinstallprompt + service worker + standalone auto-hide)
+  (function setupPwaInstall() {
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+    const btn = document.getElementById('hg-install-btn');
+    const modal = document.getElementById('hg-install-modal');
+    const closeBtn = document.getElementById('hg-install-close');
+    const isStandalone = () =>
+      window.matchMedia('(display-mode: standalone)').matches ||
+      window.navigator.standalone === true;
+    let deferredPrompt = null;
 
+    if (btn && isStandalone()) btn.hidden = true;
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (btn && !isStandalone()) btn.hidden = false;
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredPrompt = null;
+      if (btn) btn.hidden = true;
+    });
+
+    if (btn) {
+      btn.addEventListener('click', async () => {
+        if (deferredPrompt) {
+          deferredPrompt.prompt();
+          try { await deferredPrompt.userChoice; } catch (_) {}
+          deferredPrompt = null;
+        } else if (modal) {
+          modal.classList.add('open');
+        }
+      });
+    }
+    if (closeBtn && modal) closeBtn.addEventListener('click', () => modal.classList.remove('open'));
+    if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+  })();
+  
   // Expose pure math helper for automated verification checks
   window.HG_STORE = { buildPayPalOrderPayload, buildFormelleUrl, HG_CONFIG };
 
