@@ -620,8 +620,77 @@
       return;
     }
 
-      if (state.route === 'city-houston') {
-      const submitUrl = HG_CONFIG.formelleBaseUrl + '?form=' + encodeURIComponent(HG_CONFIG.formelleFormId) + '&topic=City+Guide+Submission';
+          if (state.route === 'city-houston' || state.route === 'city-guide') {
+      const cityName = (state.route === 'city-houston' ? 'Houston, TX' : (state.activeCityName || 'Houston, TX'));
+      const submitUrl = HG_CONFIG.formelleBaseUrl
+        + '?form=' + encodeURIComponent(HG_CONFIG.formelleFormId)
+        + '&item=' + encodeURIComponent(cityName + ' City Guide')
+        + '&category=' + encodeURIComponent('City Guide Submission')
+        + '&ref=' + encodeURIComponent(HG_CONFIG.domainRef)
+        + '&lock=1';
+
+      const CITY_LISTINGS = {
+        'Houston, TX': {
+          'Restaurants & Takeout': [
+            {
+              name: 'Mike’s Seafood',
+              logo: 'https://cdn.shopify.com/s/files/1/1008/4384/7955/files/mikes-seafood-official-logo.png?v=1794968632',
+              desc: 'Seafood restaurant on South Texas 6 serving fried fish and other seafood dishes, with takeout available.',
+              addr: '9449 S Texas 6, Houston, TX 77083',
+              mapUrl: 'https://maps.app.goo.gl/LnNcafa3eCMgAiGb6?g_st=ac'
+            }
+          ]
+        }
+      };
+
+      const cityListings = CITY_LISTINGS[cityName] || {};
+      const CATEGORIES = [
+        { title: 'Information & Things to Know', empty: 'Local tips, helpful visitor notes, and neighborhood highlights will appear here as profiles are added.' },
+        { title: 'Restaurants & Takeout', empty: 'Local restaurants, takeout spots, and neighborhood favorites will appear here as profiles are added.' },
+        { title: 'Groceries & Essentials', empty: 'Local markets, specialty grocers, and everyday essentials will appear here as profiles are added.' },
+        { title: 'Water Pickup & Delivery', empty: 'Local drinking water refill stations, pickup spots, and delivery providers will appear here as profiles are added.' },
+        { title: 'Shopping', empty: 'Explore local shops and markets across ' + cityName + ':', chips: ['Flea markets', 'Farmers markets', 'Artisan markets', 'Pop-up markets'] },
+        { title: 'Garage & Yard Sales', empty: 'Neighborhood garage sales, yard sales, and estate finds will appear here as listings are added.', showCatalogBtn: true },
+        { title: 'Attractions & Things to Do', empty: 'Local attractions, museums, and must-see spots will appear here as profiles are added.' },
+        { title: 'Events & Festivals', empty: 'Upcoming community events, fairs, and seasonal festivals will appear here as profiles are added.' },
+        { title: 'Fitness & Gyms', empty: 'Local gyms, studios, and training centers will appear here as profiles are added.' },
+        { title: 'Places to Go Fishing', empty: 'Local fishing spots, piers, and tackle shops will appear here as profiles are added.' },
+        { title: 'Parks & Outdoor Recreation', empty: 'Parks, walking trails, and outdoor recreation areas will appear here as profiles are added.' },
+        { title: 'Kids & Family Entertainment', empty: 'Family-friendly activities and attractions will appear here as profiles are added.' },
+        { title: 'Nightlife & Adults-Only Entertainment', empty: 'Lounges, live music venues, and evening entertainment will appear here as profiles are added.' },
+        { title: 'Local Services', empty: 'Trusted neighborhood and business services will appear here as profiles are added.' },
+        { title: 'Transportation & Delivery', empty: 'Local transit, shuttle, and delivery services will appear here as profiles are added.' },
+        { title: 'Places to Stay', empty: 'Local hotels and visitor lodging options will appear here as profiles are added.' }
+      ];
+
+      const catsHtml = CATEGORIES.map(cat => {
+        const bizList = cityListings[cat.title] || [];
+        const hasBiz = bizList.length > 0;
+        const catSubmitUrl = HG_CONFIG.formelleBaseUrl
+          + '?form=' + encodeURIComponent(HG_CONFIG.formelleFormId)
+          + '&item=' + encodeURIComponent(cityName + ' — ' + cat.title)
+          + '&category=' + encodeURIComponent('City Guide Submission')
+          + '&ref=' + encodeURIComponent(HG_CONFIG.domainRef)
+          + '&lock=1';
+        const innerHtml = hasBiz
+          ? bizList.map(b => `
+              <div class="hg-biz-card">
+                <img class="hg-biz-logo" src="${esc(b.logo)}" alt="${esc(b.name)} logo" loading="lazy" />
+                <h3>${esc(b.name)}</h3>
+                <p class="hg-biz-desc">${esc(b.desc)}</p>
+                <p class="hg-biz-addr">${esc(b.addr)}</p>
+                <a class="hg-btn-green" href="${esc(b.mapUrl)}" target="_blank" rel="noopener">View Map &amp; Directions</a>
+              </div>`).join('')
+          : `<p>${esc(cat.empty)}</p>
+             ${cat.chips ? `<ul>${cat.chips.map(ch => `<li>${esc(ch)}</li>`).join('')}</ul>` : ''}
+             ${cat.showCatalogBtn ? `<p><button type="button" class="hg-btn-outline" data-go-catalog>Browse haggle goods finds</button></p>` : ''}
+             <p><a class="hg-btn-outline" href="${esc(catSubmitUrl)}" target="_blank" rel="noopener noreferrer">Submit a business</a></p>`;
+        return `<details class="hg-guide-cat"${hasBiz ? ' open' : ''}>
+          <summary>${esc(cat.title)}</summary>
+          <div class="hg-guide-body">${innerHtml}</div>
+        </details>`;
+      }).join('');
+
       main.innerHTML = `
         <div class="hg-guide">
           <div class="hg-guide-top">
@@ -630,8 +699,8 @@
           </div>
           <section class="hg-guide-hero">
             <div class="hg-guide-kicker">EXPLORE LOCAL WITH haggle goods</div>
-            <h1>Your guide to Houston, TX</h1>
-            <p class="hg-guide-intro">Visiting Houston, TX or exploring your hometown? Browse food, shopping, entertainment, everyday essentials, and local services.</p>
+            <h1>Your guide to ${esc(cityName)}</h1>
+            <p class="hg-guide-intro">Visiting ${esc(cityName)} or exploring your hometown? Browse food, shopping, entertainment, everyday essentials, and local services.</p>
             <p class="hg-guide-sub">Local business listings are opening. Businesses will appear in these categories as their profiles are added.</p>
             <div class="hg-guide-actions">
               <a class="hg-btn-green" href="${esc(submitUrl)}" target="_blank" rel="noopener noreferrer">Submit a business</a>
@@ -640,106 +709,7 @@
           </section>
 
           <h2 class="hg-guide-sec-title">Explore by Category</h2>
-          <div class="hg-guide-list">
-            <details class="hg-guide-cat">
-              <summary>Information &amp; Things to Know</summary>
-              <div class="hg-guide-body"><p>Local tips, helpful visitor notes, and neighborhood highlights will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat" open>
-              <summary>Restaurants &amp; Takeout</summary>
-              <div class="hg-guide-body">
-                <div class="hg-biz-card">
-                  <img class="hg-biz-logo" src="https://cdn.shopify.com/s/files/1/1008/4384/7955/files/mikes-seafood-official-logo.png?v=1794968632" alt="Mike’s Seafood logo" loading="lazy" />
-                  <h3>Mike’s Seafood</h3>
-                  <p class="hg-biz-desc">Seafood restaurant on South Texas 6 serving fried fish and other seafood dishes, with takeout available.</p>
-                  <p class="hg-biz-addr">9449 S Texas 6, Houston, TX 77083</p>
-                  <a class="hg-btn-green" href="https://maps.app.goo.gl/LnNcafa3eCMgAiGb6?g_st=ac" target="_blank" rel="noopener">View Map &amp; Directions</a>
-                </div>
-              </div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Groceries &amp; Essentials</summary>
-              <div class="hg-guide-body"><p>Local markets, specialty grocers, and everyday essentials will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Water Pickup &amp; Delivery</summary>
-              <div class="hg-guide-body"><p>Local drinking water refill stations, pickup spots, and delivery providers will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Shopping</summary>
-              <div class="hg-guide-body">
-                <p>Explore local shops and markets across Houston, TX:</p>
-                <ul>
-                  <li>Flea markets</li>
-                  <li>Farmers markets</li>
-                  <li>Artisan markets</li>
-                  <li>Pop-up markets</li>
-                </ul>
-              </div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Garage &amp; Yard Sales</summary>
-              <div class="hg-guide-body">
-                <p>Neighborhood garage sales, yard sales, and estate finds will appear here as listings are added.</p>
-                <p><button type="button" class="hg-btn-outline" data-go-catalog>Browse haggle goods finds</button></p>
-              </div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Attractions &amp; Things to Do</summary>
-              <div class="hg-guide-body"><p>Local attractions, museums, and must-see spots will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Events &amp; Festivals</summary>
-              <div class="hg-guide-body"><p>Upcoming community events, fairs, and seasonal festivals will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Fitness &amp; Gyms</summary>
-              <div class="hg-guide-body"><p>Local gyms, studios, and training centers will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Places to Go Fishing</summary>
-              <div class="hg-guide-body"><p>Local fishing spots, piers, and tackle shops will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Parks &amp; Outdoor Recreation</summary>
-              <div class="hg-guide-body"><p>Parks, walking trails, and outdoor recreation areas will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Kids &amp; Family Entertainment</summary>
-              <div class="hg-guide-body"><p>Family-friendly activities and attractions will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Nightlife &amp; Adults-Only Entertainment</summary>
-              <div class="hg-guide-body"><p>Lounges, live music venues, and evening entertainment will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Local Services</summary>
-              <div class="hg-guide-body"><p>Trusted neighborhood and business services will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Transportation &amp; Delivery</summary>
-              <div class="hg-guide-body"><p>Local transit, shuttle, and delivery services will appear here as profiles are added.</p></div>
-            </details>
-
-            <details class="hg-guide-cat">
-              <summary>Places to Stay</summary>
-              <div class="hg-guide-body"><p>Local hotels and visitor lodging options will appear here as profiles are added.</p></div>
-            </details>
-          </div>
+          <div class="hg-guide-list">${catsHtml}</div>
 
           <p class="hg-guide-foot">Business owners: submit your city, category, service area, and official website through the City Guide form. A one-time $1 submission fee is collected at checkout.</p>
         </div>`;
@@ -760,8 +730,8 @@
         <div class="hg-featured-city-banner">
           <div class="hg-guide-kicker">Featured City Guide</div>
           <h3 style="margin:6px 0 8px;font-size:20px;color:#152019;">Your guide to Houston, TX</h3>
-          <p style="margin:0 auto 14px;max-width:520px;font-size:13.5px;color:#4e6056;">Browse 16 local categories including Restaurants &amp; Takeout featuring Mike’s Seafood.</p>
-          <button type="button" class="hg-btn-green" data-open-houston>Open Houston, TX Guide</button>
+          <p style="margin:0 auto 14px;max-width:520px;font-size:14.5px;color:#2f3e35;">Browse 16 local categories including Restaurants &amp; Takeout featuring Mike’s Seafood.</p>
+          <button type="button" class="hg-btn-green" data-open-city="Houston, TX">Open Houston, TX Guide</button>
         </div>
         <div class="hg-chips">
           <button type="button" class="hg-chip ${state.cityState === 'all' ? 'active' : ''}" data-cstate="all">All cities</button>
@@ -772,16 +742,14 @@
           ${list.map(c => {
             const isHouston = c.name === 'Houston, TX';
             return `<div class="hg-city-card ${c.featured || isHouston ? 'featured' : ''}">
-              <div style="font-size:14px;font-weight:800;color:#152019;">${esc(c.name)}</div>
-              <div style="font-size:11.5px;color:#4e6056;">${isHouston ? 'Full guide live' : (c.featured ? 'Featured city' : 'Local directory')}</div>
-              ${isHouston
-                ? `<button type="button" class="hg-btn-green" style="padding:6px 14px;font-size:12px;margin-top:4px;" data-open-houston>Open city guide</button>`
-                : `<a class="hg-btn-green" style="padding:6px 14px;font-size:12px;margin-top:4px;" href="${esc(buildFormelleUrl(c.name + ' City Guide', 'City Guide'))}" target="_blank" rel="noopener noreferrer">Open city guide</a>`}
+              <div style="font-size:15.5px;font-weight:800;color:#152019;">${esc(c.name)}</div>
+              <div style="font-size:13px;color:#2f3e35;">${isHouston ? '1 listing live · 16 categories' : '16 local categories'}</div>
+              <button type="button" class="hg-btn-green" style="padding:8px 14px;font-size:13.5px;margin-top:6px;" data-open-city="${esc(c.name)}">Open city guide</button>
             </div>`;
           }).join('')}
         </div>`;
       main.querySelector('[data-go-home]').addEventListener('click', () => navigate('home'));
-      main.querySelectorAll('[data-open-houston]').forEach(b => b.addEventListener('click', () => navigate('city-houston')));
+      main.querySelectorAll('[data-open-city]').forEach(b => b.addEventListener('click', () => navigate('city-guide', b.dataset.openCity)));
       main.querySelector('#hg-city-search').addEventListener('input', e => { state.cityQuery = e.target.value; renderView(); });
       main.querySelectorAll('[data-cstate]').forEach(b => b.addEventListener('click', () => { state.cityState = b.dataset.cstate; renderView(); }));
       return;
@@ -847,6 +815,8 @@
     if (route === 'collection') state.activeCollectionHandle = param || '';
     if (route === 'catalog' && typeof param === 'string') state.searchQuery = param;
     if (route === 'home') state.searchQuery = '';
+    if (route === 'city-guide') state.activeCityName = param || 'Houston, TX';
+
     closeAllDrawers();
     renderView();
     window.scrollTo({ top: 0, behavior: 'smooth' });
