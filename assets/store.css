@@ -991,3 +991,20 @@ html, body {
   .hg-install-btn { font-size: 13.5px; padding: 7px 14px; }
   .hg-ask-pill { font-size: 14px; padding: 8px 14px; }
 }
+
+/* Clean 2-side header after removing duplicate Menu & Cart buttons */
+.hg-head-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+}
+.hg-logo-btn {
+  justify-self: auto;
+  min-width: 0;
+}
+.hg-head-actions {
+  justify-self: auto;
+  flex-shrink: 0;
+}
