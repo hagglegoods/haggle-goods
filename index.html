@@ -4,7 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>haggle goods</title>
-  <link rel="stylesheet" href="assets/store.css?v=2" />
+  <meta name="theme-color" content="#103829" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="haggle goods" />
+  <link rel="apple-touch-icon" href="https://charger.hagglegoods.store/haggle-goods-logo.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="assets/store.css?v=3" />
 </head>
 <body>
   <div class="hg-announcement">
@@ -25,7 +30,13 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
           <span class="hg-cart-dot" data-cart-count>0</span>
         </button>
-        <button id="hg-ask-btn" type="button" class="hg-ask-pill">Ask Haggle</button>
+        <div class="hg-head-cta-stack">
+          <button id="hg-install-btn" type="button" class="hg-install-btn" aria-label="Install haggle goods app">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span>Install App</span>
+          </button>
+          <button id="hg-ask-btn" type="button" class="hg-ask-pill">Ask Haggle</button>
+        </div>
       </div>
     </div>
     <div class="hg-search-band">
@@ -48,18 +59,33 @@
         <a data-formelle data-formelle-cat="General Inquiry" href="https://formelle.appyss.store/?form=7dbc9775-7ade-4d13-9f1e-6f53e2d4915e">Contact Us</a>
         <a href="https://youtube.com/@hagglegoods" target="_blank" rel="noopener noreferrer">YouTube</a>
       </div>
-      <div style="font-size:12px;color:#4e6056;">Shipping only · 14-day return window · Customer support via contact form</div>
+      <div class="hg-footer-note">Shipping only · 14-day return window · Customer support via contact form</div>
       <div class="hg-copy">© Powered by haggle goods.</div>
     </div>
   </footer>
 
   <!-- Mobile bottom dock -->
   <nav class="hg-dock" aria-label="Mobile navigation">
-    <button type="button" data-nav="home" class="active"><span>Home</span></button>
-    <button type="button" onclick="document.getElementById('hg-open-menu').click()"><span>Menu</span></button>
-    <button type="button" data-nav="likes"><span>Likes</span></button>
-    <button type="button" data-nav="cities"><span>Cities</span></button>
-    <button type="button" id="hg-dock-cart"><span>Cart</span></button>
+    <button type="button" data-nav="home" class="active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" onclick="document.getElementById('hg-open-menu').click()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      <span>Menu</span>
+    </button>
+    <button type="button" data-nav="likes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>Likes</span>
+    </button>
+    <button type="button" data-nav="cities">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Cities</span>
+    </button>
+    <button type="button" id="hg-dock-cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 10.5a2 2 0 0 0 2 1.5h7.6a2 2 0 0 0 2-1.5L21 8H6"/></svg>
+      <span>Cart</span>
+    </button>
   </nav>
 
   <!-- Menu drawer -->
@@ -120,6 +146,14 @@
 
   <div id="hg-toast" class="hg-toast" role="status" aria-live="polite"></div>
 
-  <script src="assets/store.js?v=1"></script>
+  <!-- Install App fallback modal (iOS / non-Chrome) -->
+  <div id="hg-install-modal" class="hg-install-modal" role="dialog" aria-modal="true" aria-labelledby="hg-install-title">
+    <div class="hg-install-card">
+      <h3 id="hg-install-title">Install haggle goods</h3>
+      <p>On <strong>iPhone / Safari</strong>: tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>.<br/>On <strong>Android / Chrome</strong>: tap the menu (⋮), then <strong>Install app</strong> or <strong>Add to Home screen</strong>.</p>
+      <button id="hg-install-close" type="button" class="hg-btn-green">Got it</button>
+    </div>
+  </div>
+  <script src="assets/store.js?v=2"></script>
 </body>
 </html>
