@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-title" content="haggle goods" />
   <link rel="apple-touch-icon" href="https://charger.hagglegoods.store/haggle-goods-logo.png" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="assets/store.css?v=3" />
+  <link rel="stylesheet" href="assets/store.css?v=4" />
 </head>
 <body>
   <div class="hg-announcement">
@@ -18,18 +18,11 @@
 
   <header class="hg-header">
     <div class="hg-head-inner">
-      <div style="justify-self:start;">
-        <button id="hg-open-menu" type="button" class="hg-btn-outline" style="padding:7px 12px;font-size:12.5px;" aria-label="Open menu">Menu</button>
-      </div>
       <button type="button" class="hg-logo-btn" data-nav="home" aria-label="haggle goods home">
         <span class="hg-logo-ring"><img src="https://charger.hagglegoods.store/haggle-goods-logo.png" alt="haggle goods" /></span>
         <span class="hg-brand-word">haggle goods</span>
       </button>
       <div class="hg-head-actions">
-        <button id="hg-open-cart" type="button" class="hg-box-btn" aria-label="Open cart">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-          <span class="hg-cart-dot" data-cart-count>0</span>
-        </button>
         <div class="hg-head-cta-stack">
           <button id="hg-install-btn" type="button" class="hg-install-btn" aria-label="Install haggle goods app">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
@@ -70,7 +63,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>
       <span>Home</span>
     </button>
-    <button type="button" onclick="document.getElementById('hg-open-menu').click()">
+    <button type="button" onclick="document.getElementById('hg-menu-drawer').classList.add('open')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
       <span>Menu</span>
     </button>
