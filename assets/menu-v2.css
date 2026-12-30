@@ -1,0 +1,248 @@
+/* haggle goods — Full 40/613 Desktop + Mobile Navigation (v2)
+ * Structure & links match haggle-goods-full-menu-99586f99.md verbatim.
+ * Note: Visual styling uses current haggle goods design tokens (#103829, #152019),
+ * not unseen legacy Shopify screenshots.
+ */
+
+/* Focus visibility for keyboard navigation */
+.hg-nav-link:focus-visible,
+.hg-nav-toggle:focus-visible,
+.hg-menu-search:focus-visible {
+  outline: 2.5px solid #103829;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* Desktop scrollable bar + dropdown/flyout panels (>= 1024px) */
+.hg-desktop-nav {
+  display: none;
+  background: #ffffff;
+  border-top: 1px solid #e6ece8;
+  border-bottom: 1px solid #d4e4d9;
+  position: relative;
+  z-index: 38;
+}
+@media (min-width: 1024px) {
+  .hg-desktop-nav { display: block; }
+}
+.hg-dnav-scroll {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 0 16px;
+  scrollbar-width: thin;
+}
+.hg-dnav-item {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: stretch;
+}
+.hg-dnav-pair {
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 2.5px solid transparent;
+}
+.hg-dnav-item.is-open > .hg-dnav-pair,
+.hg-dnav-item:hover > .hg-dnav-pair {
+  border-bottom-color: #103829;
+}
+.hg-dnav-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 6px 12px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #152019;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.hg-dnav-link:hover { color: #103829; }
+.hg-dnav-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 36px;
+  padding: 0;
+  margin-right: 4px;
+  background: none;
+  border: 0;
+  color: #103829;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.hg-dnav-toggle:hover { background: #f1faf4; }
+.hg-dnav-panel {
+  display: none;
+  position: fixed;
+  z-index: 60;
+  min-width: 260px;
+  max-width: 340px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #cce4d3;
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 14px 36px rgba(16, 56, 41, 0.16);
+}
+.hg-dnav-panel.is-open { display: block; }
+.hg-dnav-sublist,
+.hg-dnav-sublist ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hg-dnav-subrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  border-radius: 8px;
+}
+.hg-dnav-subrow:hover { background: #f3f8f4; }
+.hg-dnav-sublink {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 8px 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #152019;
+  text-decoration: none;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
+.hg-dnav-sublink:hover { color: #103829; }
+.hg-dnav-subtoggle {
+  flex: 0 0 32px;
+  height: 32px;
+  background: none;
+  border: 0;
+  color: #103829;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.hg-dnav-subtoggle:hover { background: #e1f4e7; }
+.hg-dnav-children {
+  display: none;
+  padding-left: 14px;
+  margin-left: 10px;
+  border-left: 2px solid #dcebe1;
+}
+.hg-dnav-node.is-open > .hg-dnav-children { display: block; }
+.hg-nav-placeholder {
+  font-size: 11px;
+  font-weight: 700;
+  color: #8a4b08;
+  background: #fff4e5;
+  border: 1px solid #f5d0a1;
+  border-radius: 999px;
+  padding: 1px 6px;
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+/* Mobile scrollable drawer + nested accordions (<= 1023px) */
+#hg-menu-drawer .drawer {
+  width: min(92vw, 390px);
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+#hg-menu-drawer .drawer-body {
+  padding: 12px 14px 28px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.hg-menu-search-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #ffffff;
+  padding: 2px 0 12px;
+  border-bottom: 1px solid #e6ece8;
+  margin-bottom: 10px;
+}
+.hg-menu-search {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1.5px solid #cce4d3;
+  border-radius: 999px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #152019;
+  background: #f7fbf8;
+}
+.hg-menu-search::placeholder { color: #4e6056; }
+.hg-mnav-list,
+.hg-mnav-sub {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hg-mnav-row {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 6px;
+  border-bottom: 1px solid #eef3ef;
+  min-height: 46px;
+}
+.hg-mnav-link {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 11px 6px;
+  font-size: 15.5px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #152019;
+  text-decoration: none;
+  overflow-wrap: break-word;
+}
+.hg-mnav-link:hover { color: #103829; }
+.hg-mnav-toggle {
+  flex: 0 0 44px;
+  min-height: 44px;
+  background: none;
+  border: 0;
+  color: #103829;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.hg-mnav-toggle:hover { background: #f1faf4; }
+.hg-mnav-branch > .hg-mnav-sub {
+  display: none;
+  padding-left: 14px;
+  margin-left: 8px;
+  border-left: 2px solid #dcebe1;
+}
+.hg-mnav-branch.is-open > .hg-mnav-sub { display: block; }
+.hg-mnav-sub .hg-mnav-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2d24;
+  padding: 10px 6px;
+}
+.hg-menu-empty {
+  padding: 20px 10px;
+  text-align: center;
+  font-size: 15px;
+  color: #2f3e35;
+}
