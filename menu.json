@@ -1,0 +1,2702 @@
+{
+  "brand": "haggle goods",
+  "version": "2.0",
+  "source": "haggle-goods-full-menu-99586f99.md",
+  "stats": {
+    "topLevelCount": 40,
+    "level1Count": 227,
+    "level2Count": 346,
+    "totalItems": 613,
+    "placeholderHashCount": 4,
+    "matchedCollections": 238,
+    "missingCollectionsInCatalog": 206
+  },
+  "items": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "haggle+ & More",
+      "url": "/pages/haggleplus",
+      "children": [
+        {
+          "label": "haggle+ Membership",
+          "url": "/products/haggle-monthly-membership"
+        },
+        {
+          "label": "Haggle Cash",
+          "url": "/pages/haggle-cash-earn-spend-store-credit"
+        },
+        {
+          "label": "Haggle Rewards",
+          "url": "https://hagglegoods.store/pages/haggle-rewards-earn-redeem-points"
+        },
+        {
+          "label": "haggle goods Evolution",
+          "url": "/pages/haggle-goods-evolution"
+        }
+      ]
+    },
+    {
+      "label": "Buy, Sell & Trade",
+      "url": "https://hagglegoods.store/#",
+      "children": [
+        {
+          "label": "Buy: Shop Haggle Goods",
+          "url": "https://hagglegoods.store/collections/all"
+        },
+        {
+          "label": "Make an Offer",
+          "url": "https://hagglegoods.store/#"
+        },
+        {
+          "label": "My Listings",
+          "url": "https://hagglegoods.store/#"
+        },
+        {
+          "label": "Seller Dashboard",
+          "url": "https://hagglegoods.store/#"
+        }
+      ]
+    },
+    {
+      "label": "Arts & Crafts",
+      "url": "/pages/artsandcrafts",
+      "children": [
+        {
+          "label": "Shop All Arts & Crafts",
+          "url": "/collections/shop-all-arts-crafts"
+        },
+        {
+          "label": "Blank Crafting Surfaces",
+          "url": "/collections/arts-crafts-blank-crafting-surfaces"
+        },
+        {
+          "label": "Craft Tools",
+          "url": "/collections/arts-crafts-craft-tools"
+        },
+        {
+          "label": "Drawing & Coloring",
+          "url": "/collections/drawing-coloring"
+        },
+        {
+          "label": "Floral Crafts",
+          "url": "/collections/arts-crafts-floral-crafts"
+        },
+        {
+          "label": "Paint Supplies",
+          "url": "/collections/arts-crafts-paint-supplies"
+        },
+        {
+          "label": "Paper Crafts & Vinyl",
+          "url": "/collections/arts-crafts-paper-crafts-and-vinyl"
+        },
+        {
+          "label": "Ribbon, Raffia, Cord & Mesh",
+          "url": "/collections/arts-crafts-ribbon-raffia-cord-and-mesh"
+        },
+        {
+          "label": "Seasonal & Holiday",
+          "url": "/pages/seasonalandholiday",
+          "children": [
+            {
+              "label": "Valentine's Day",
+              "url": "/collections/seasonal-holiday-valentines-day"
+            }
+          ]
+        },
+        {
+          "label": "Wood and Metal Crafts",
+          "url": "/collections/arts-crafts-wood-and-metal-crafts"
+        },
+        {
+          "label": "Yarn and Fabric Crafts",
+          "url": "/collections/arts-crafts-yarn-and-fabric-crafts"
+        }
+      ]
+    },
+    {
+      "label": "Auto & Tires",
+      "url": "/pages/autoandtires",
+      "children": [
+        {
+          "label": "Shop All Auto & Tires",
+          "url": "/collections/shop-all-auto-tires"
+        },
+        {
+          "label": "Automotive & Parts",
+          "url": "/pages/automotiveandparts",
+          "children": [
+            {
+              "label": "Oil Filters",
+              "url": "/collections/automotive-parts-oil-filters"
+            }
+          ]
+        },
+        {
+          "label": "Car Accessories",
+          "url": "/pages/caraccessories",
+          "children": [
+            {
+              "label": "Shop All Car Accessories",
+              "url": "/collections/shop-all-car-chargers"
+            },
+            {
+              "label": "Car Chargers",
+              "url": "/collections/car-chargers"
+            },
+            {
+              "label": "Towing & Trailer Accessories",
+              "url": "/collections/car-accessories-towing-trailer-accessories"
+            },
+            {
+              "label": "Travel Mugs",
+              "url": "/collections/car-accessories-travel-mugs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Baby & Toddler",
+      "url": "/collections/shop-all-baby-toddler",
+      "children": [
+        {
+          "label": "Shop All Baby & Toddler",
+          "url": "/collections/shop-all-baby-toddler"
+        },
+        {
+          "label": "Baby Bath & Skin Care",
+          "url": "/collections/baby-bath-skin-care"
+        },
+        {
+          "label": "Baby Feeding",
+          "url": "/collections/baby-feeding"
+        },
+        {
+          "label": "Baby Toys",
+          "url": "/collections/baby-toys"
+        },
+        {
+          "label": "Baby Wipes",
+          "url": "/collections/baby-wipes"
+        },
+        {
+          "label": "Diapers & Potty Training",
+          "url": "/collections/diapers-potty-training"
+        },
+        {
+          "label": "Nursery & Accessories",
+          "url": "/collections/nursery-accessories"
+        },
+        {
+          "label": "Pacifiers & Teethers",
+          "url": "/collections/pacifiers-teethers"
+        },
+        {
+          "label": "Toddler Essentials",
+          "url": "/collections/toddler-essentials"
+        }
+      ]
+    },
+    {
+      "label": "Bath & Body",
+      "url": "/pages/bathandbody",
+      "children": [
+        {
+          "label": "Shop All Bath & Body",
+          "url": "/collections/shop-all-bath-body"
+        },
+        {
+          "label": "Bar Soap",
+          "url": "/collections/bath-body-bar-soap"
+        },
+        {
+          "label": "Body Mist",
+          "url": "/collections/bath-body-body-mist"
+        },
+        {
+          "label": "Skincare",
+          "url": "/collections/bath-body-skincare"
+        }
+      ]
+    },
+    {
+      "label": "Bathroom Accessories",
+      "url": "/pages/bathroomaccessories",
+      "children": [
+        {
+          "label": "Shop All Bathroom Accessories",
+          "url": "/collections/shop-all-bathroom-accessories"
+        },
+        {
+          "label": "Shower Curtains",
+          "url": "/collections/shower-curtains"
+        }
+      ]
+    },
+    {
+      "label": "Books",
+      "url": "/pages/books",
+      "children": [
+        {
+          "label": "Shop All Books",
+          "url": "/collections/shop-all-books"
+        },
+        {
+          "label": "Hardcover Books",
+          "url": "/pages/hardcoverbooks",
+          "children": [
+            {
+              "label": "Children’s Fiction",
+              "url": "/collections/books-childrens-fiction"
+            },
+            {
+              "label": "Non-Fiction",
+              "url": "/collections/books-non-fiction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Cleaning & Storage",
+      "url": "/pages/cleaningandstorage",
+      "children": [
+        {
+          "label": "Shop All Cleaning & Storage",
+          "url": "/collections/shop-all-cleaning-storage"
+        },
+        {
+          "label": "Cleaners",
+          "url": "/pages/cleaners",
+          "children": [
+            {
+              "label": "All-Purpose Cleaners",
+              "url": "/collections/cleaners-all-purpose-cleaners"
+            },
+            {
+              "label": "Bathroom Cleaners",
+              "url": "/collections/cleaners-bathroom-cleaners"
+            }
+          ]
+        },
+        {
+          "label": "Laundry Care",
+          "url": "/collections/laundry-care",
+          "children": [
+            {
+              "label": "Detergent",
+              "url": "/collections/detergent"
+            },
+            {
+              "label": "Fabric Softener & Dryer Sheets",
+              "url": "/collections/fabric-softener-dryer-sheets"
+            },
+            {
+              "label": "Stain Remover & Bleach",
+              "url": "/collections/stain-remover-bleach"
+            },
+            {
+              "label": "Hampers, Baskets & Clothespins",
+              "url": "/collections/hampers-baskets-clothespins"
+            },
+            {
+              "label": "Hangers & Lint Rollers",
+              "url": "/collections/hangers-lint-rollers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Electronics",
+      "url": "/pages/electronics",
+      "children": [
+        {
+          "label": "Shop All Electronics",
+          "url": "/collections/shop-all-electronics"
+        },
+        {
+          "label": "Cables & Adapters",
+          "url": "/collections/electronics-cables-adapters",
+          "children": [
+            {
+              "label": "Audio & AUX Cables",
+              "url": "/collections/electronics-audio-aux-cables"
+            }
+          ]
+        },
+        {
+          "label": "Camera Battery Chargers",
+          "url": "/collections/electronics-camera-battery-chargers"
+        },
+        {
+          "label": "Chargers & Power Adapters",
+          "url": "/collections/chargers-power-adapters"
+        },
+        {
+          "label": "Computers & Software",
+          "url": "/collections/electronics-computers-software"
+        },
+        {
+          "label": "Electric Scooters",
+          "url": "/collections/electronics-electric-scooters"
+        },
+        {
+          "label": "Gaming Chargers",
+          "url": "/collections/electronics-gaming-chargers"
+        },
+        {
+          "label": "Headphones",
+          "url": "/collections/electronics-headphones",
+          "children": [
+            {
+              "label": "Earbud & In-Ear Headphones",
+              "url": "/collections/electronics-earbud-in-ear-headphones"
+            },
+            {
+              "label": "Noise-Cancelling Headphones",
+              "url": "/collections/electronics-noise-cancelling-headphones"
+            },
+            {
+              "label": "Wired Headphones",
+              "url": "/collections/electronics-wired-headphones"
+            }
+          ]
+        },
+        {
+          "label": "Home & Office Phones",
+          "url": "/collections/electronics-home-office-phones",
+          "children": [
+            {
+              "label": "Corded Phones",
+              "url": "/collections/electronics-corded-phones"
+            }
+          ]
+        },
+        {
+          "label": "Microphones",
+          "url": "/collections/electronics-microphones"
+        },
+        {
+          "label": "Phone Cases & Screen Protectors",
+          "url": "/collections/phone-cases-screen-protectors"
+        },
+        {
+          "label": "Power Banks",
+          "url": "/collections/electronics-power-banks"
+        },
+        {
+          "label": "Speaker Accessories",
+          "url": "/pages/speaker-accessories",
+          "children": [
+            {
+              "label": "Speaker Bags, Covers & Cases",
+              "url": "/collections/speaker-accessories-speaker-bags-covers-cases"
+            }
+          ]
+        },
+        {
+          "label": "TV & Home Theater",
+          "url": "/collections/electronics-tv-home-theater"
+        }
+      ]
+    },
+    {
+      "label": "Designer Body Oils",
+      "url": "/pages/designerbodyoils",
+      "children": [
+        {
+          "label": "Shop All Designer Body Oils",
+          "url": "/collections/shop-all-designer-body-oils"
+        },
+        {
+          "label": "New Arrivals",
+          "url": "/collections/designer-body-oils-new-arrivals"
+        },
+        {
+          "label": "Men",
+          "url": "/collections/designer-body-oils-men"
+        },
+        {
+          "label": "Women",
+          "url": "/collections/designer-body-oils-women"
+        },
+        {
+          "label": "Unisex",
+          "url": "/collections/designer-body-oils-unisex"
+        },
+        {
+          "label": "Air Freshener Sprays & Burning Oil",
+          "url": "/collections/designer-body-oils-air-freshener-sprays-burning-oil"
+        },
+        {
+          "label": "Argan Hair & Skincare",
+          "url": "/collections/designer-body-oils-argan-hair-skincare"
+        },
+        {
+          "label": "Essential Oils",
+          "url": "/collections/designer-body-oils-essential-oils"
+        },
+        {
+          "label": "Printable Fragrance List",
+          "url": "/pages/printable-fragrance-list"
+        }
+      ]
+    },
+    {
+      "label": "Fashion (Men)",
+      "url": "/pages/mensfashion",
+      "children": [
+        {
+          "label": "Shop All Men's Fashion",
+          "url": "/collections/shop-all-mens-fashion"
+        },
+        {
+          "label": "Clothing",
+          "url": "/pages/menclothing",
+          "children": [
+            {
+              "label": "Shop All Men Clothing",
+              "url": "/collections/shop-all-men-clothing"
+            },
+            {
+              "label": "Active & Outdoor",
+              "url": "/collections/clothing-mens-active-outdoor"
+            },
+            {
+              "label": "Designer",
+              "url": "/collections/clothing-mens-designer"
+            },
+            {
+              "label": "Dress Shirts",
+              "url": "/collections/clothing-mens-dress-shirts"
+            },
+            {
+              "label": "Graphic Tees",
+              "url": "/collections/clothing-mens-graphic-tees"
+            },
+            {
+              "label": "Hoodies & Sweatshirts",
+              "url": "/collections/clothing-mens-hoodies-sweatshirts"
+            },
+            {
+              "label": "Jackets & Coats",
+              "url": "/collections/clothing-mens-jackets-coats"
+            },
+            {
+              "label": "Jeans",
+              "url": "/collections/clothing-mens-jeans"
+            },
+            {
+              "label": "Matching Sets",
+              "url": "/collections/clothing-mens-matching-sets"
+            },
+            {
+              "label": "Pajamas & Loungewear",
+              "url": "/collections/clothing-mens-pajamas-loungewear"
+            },
+            {
+              "label": "Pants",
+              "url": "/collections/clothing-mens-pants"
+            },
+            {
+              "label": "Shirts",
+              "url": "/collections/clothing-mens-shirts"
+            },
+            {
+              "label": "Shorts",
+              "url": "/collections/clothing-mens-shorts"
+            },
+            {
+              "label": "Socks",
+              "url": "/collections/clothing-mens-socks"
+            },
+            {
+              "label": "Sport Coats & Blazers",
+              "url": "/collections/clothing-mens-sport-coats-blazers"
+            },
+            {
+              "label": "Suit Separates",
+              "url": "/collections/clothing-mens-suit-separates"
+            },
+            {
+              "label": "Suits",
+              "url": "/collections/clothing-mens-suits"
+            },
+            {
+              "label": "Sweaters",
+              "url": "/collections/clothing-mens-sweaters"
+            },
+            {
+              "label": "Swim Trunks",
+              "url": "/collections/clothing-mens-swim-trunks"
+            },
+            {
+              "label": "Underwear",
+              "url": "/collections/clothing-mens-underwear"
+            }
+          ]
+        },
+        {
+          "label": "Fragrance",
+          "url": "/pages/mensfragrance",
+          "children": [
+            {
+              "label": "Shop All Men's Fragrances",
+              "url": "/collections/shop-all-mens-fragrance"
+            },
+            {
+              "label": "Eau De Toilette",
+              "url": "/collections/mens-fragrance-eau-de-toilette"
+            },
+            {
+              "label": "Eau De Parfum",
+              "url": "/collections/mens-fragrance-eau-de-parfum"
+            },
+            {
+              "label": "Parfum",
+              "url": "/collections/mens-fragrance-parfum"
+            },
+            {
+              "label": "Extrait De Parfum",
+              "url": "/collections/mens-fragrance-extrait-de-parfum"
+            }
+          ]
+        },
+        {
+          "label": "Shoes",
+          "url": "/pages/mensshoes",
+          "children": [
+            {
+              "label": "Shop All Men's Shoes",
+              "url": "/collections/shop-all-mens-shoes"
+            },
+            {
+              "label": "Boots",
+              "url": "/collections/mens-shoes-boots"
+            },
+            {
+              "label": "Casual Shoes",
+              "url": "/collections/mens-shoes-casual-shoes"
+            },
+            {
+              "label": "Cleats",
+              "url": "/collections/mens-shoes-cleats"
+            },
+            {
+              "label": "Designer",
+              "url": "/collections/mens-shoes-designer"
+            },
+            {
+              "label": "Dress Shoes",
+              "url": "/collections/mens-shoes-dress-shoes"
+            },
+            {
+              "label": "Loafers",
+              "url": "/collections/mens-shoes-loafers-slippers"
+            },
+            {
+              "label": "Sandals",
+              "url": "/collections/mens-shoes-slides-sandals"
+            },
+            {
+              "label": "Slip-ons",
+              "url": "/collections/mens-shoes-slip-ons"
+            },
+            {
+              "label": "Slippers",
+              "url": "/collections/mens-shoes-slippers"
+            },
+            {
+              "label": "Sneakers",
+              "url": "/collections/mens-shoes-sneakers"
+            }
+          ]
+        },
+        {
+          "label": "Sunglasses",
+          "url": "/pages/menssunglasses",
+          "children": [
+            {
+              "label": "Shop All Men's Sunglasses",
+              "url": "/collections/shop-all-mens-sunglasses"
+            },
+            {
+              "label": "Cartier",
+              "url": "/collections/mens-fashion-sunglasses"
+            }
+          ]
+        },
+        {
+          "label": "Watches",
+          "url": "/collections/mens-fashion-watches"
+        }
+      ]
+    },
+    {
+      "label": "Fashion (Women)",
+      "url": "/pages/womensfashion",
+      "children": [
+        {
+          "label": "Shop All Women's Fashion",
+          "url": "/collections/shop-all-womens-fashion"
+        },
+        {
+          "label": "Beauty",
+          "url": "/pages/womenbeauty"
+        },
+        {
+          "label": "Clothing",
+          "url": "/pages/womenclothing",
+          "children": [
+            {
+              "label": "Dresses",
+              "url": "/collections/women-dresses-evening-gown"
+            },
+            {
+              "label": "Sweaters & Sweatshirts",
+              "url": "/collections/women-clothing-sweaters-sweatshirts"
+            }
+          ]
+        },
+        {
+          "label": "Fragrance",
+          "url": "/pages/womensfragrance",
+          "children": [
+            {
+              "label": "Eau De Parfum",
+              "url": "/collections/womens-fragrance-eau-de-parfum"
+            },
+            {
+              "label": "Eau De Toilette",
+              "url": "/collections/womens-fragrance-eau-de-toilette"
+            },
+            {
+              "label": "Extrait De Parfum",
+              "url": "/collections/womens-fragrance-extrait-de-parfum"
+            },
+            {
+              "label": "Parfum",
+              "url": "/collections/womens-fragrance-parfum"
+            }
+          ]
+        },
+        {
+          "label": "Handbags",
+          "url": "/pages/womenhandbags",
+          "children": [
+            {
+              "label": "Crossbody",
+              "url": "/collections/women-handbags-crossbody"
+            },
+            {
+              "label": "Tote",
+              "url": "/collections/tote"
+            }
+          ]
+        },
+        {
+          "label": "Jewelry",
+          "url": "/collections/shop-all-womens-jewelry",
+          "children": [
+            {
+              "label": "Shop All",
+              "url": "/collections/shop-all-womens-jewelry"
+            },
+            {
+              "label": "Necklaces",
+              "url": "/collections/womens-fashion-necklaces"
+            },
+            {
+              "label": "Earrings",
+              "url": "/collections/womens-fashion-earrings"
+            },
+            {
+              "label": "Bracelets",
+              "url": "/collections/womens-fashion-bracelets"
+            },
+            {
+              "label": "Rings",
+              "url": "/collections/womens-fashion-rings"
+            },
+            {
+              "label": "Diamonds",
+              "url": "/collections/womens-fashion-diamonds"
+            },
+            {
+              "label": "Watches",
+              "url": "/collections/womens-fashion-watches"
+            }
+          ]
+        },
+        {
+          "label": "Shoes",
+          "url": "/pages/womensshoes",
+          "children": [
+            {
+              "label": "Boots",
+              "url": "/collections/womens-shoes-boots"
+            },
+            {
+              "label": "Clogs",
+              "url": "/collections/womens-shoes-clogs"
+            },
+            {
+              "label": "Flats",
+              "url": "/collections/womens-shoes-flats"
+            },
+            {
+              "label": "Heels",
+              "url": "/collections/womens-shoes-heels"
+            },
+            {
+              "label": "Sneakers",
+              "url": "/collections/womens-shoes-sneakers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Food, Candy & Drinks",
+      "url": "/pages/foodcandyanddrinks",
+      "children": [
+        {
+          "label": "Shop All Food, Candy & Drinks",
+          "url": "/collections/shop-all-food-candy-drinks"
+        },
+        {
+          "label": "Candy",
+          "url": "/pages/candy",
+          "children": [
+            {
+              "label": "Chewy Candy",
+              "url": "/collections/candy-chewy"
+            },
+            {
+              "label": "Dark Chocolate",
+              "url": "/collections/candy-dark-chocolate"
+            }
+          ]
+        },
+        {
+          "label": "Food",
+          "url": "/pages/food",
+          "children": [
+            {
+              "label": "Breakfast & Cereal",
+              "url": "/collections/food-breakfast-cereal"
+            }
+          ]
+        },
+        {
+          "label": "Snacks",
+          "url": "/pages/snacks",
+          "children": [
+            {
+              "label": "Nuts & Seeds",
+              "url": "/collections/snacks-nuts-seeds"
+            }
+          ]
+        },
+        {
+          "label": "Drinks",
+          "url": "/pages/drinks",
+          "children": [
+            {
+              "label": "Juice & Juice Boxes",
+              "url": "/collections/drinks-juice-juice-boxes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Gift Cards",
+      "url": "/pages/giftcards",
+      "children": [
+        {
+          "label": "Gift Cards",
+          "url": "/products/haggle-goods-gift-cards"
+        }
+      ]
+    },
+    {
+      "label": "Health & Wellness",
+      "url": "/pages/healthandwellness",
+      "children": [
+        {
+          "label": "Shop All Health & Wellness",
+          "url": "/collections/shop-all-health-wellness"
+        },
+        {
+          "label": "African Hair Care",
+          "url": "/collections/health-wellness-african-hair-care"
+        },
+        {
+          "label": "African Skin Care",
+          "url": "/collections/health-wellness-african-skin-care"
+        },
+        {
+          "label": "Aphrodisiacs",
+          "url": "/collections/health-wellness-aphrodisiacs"
+        },
+        {
+          "label": "Bitters & Detox",
+          "url": "/collections/health-wellness-bitters-detox"
+        },
+        {
+          "label": "Herbal Deodorants",
+          "url": "/collections/health-wellness-herbal-deodorants"
+        },
+        {
+          "label": "Herbal Supplements / Natural Supplements",
+          "url": "/collections/health-wellness-herbal-supplements-natural-supplements"
+        },
+        {
+          "label": "Jars, Packaging, DIY",
+          "url": "/collections/health-wellness-jars-packaging-diy"
+        },
+        {
+          "label": "Natural Health Care",
+          "url": "/collections/health-wellness-natural-health-care"
+        },
+        {
+          "label": "Other Health & Beauty",
+          "url": "/collections/health-wellness-other-health-beauty"
+        },
+        {
+          "label": "Other Skin Care",
+          "url": "/collections/health-wellness-other-skin-care"
+        },
+        {
+          "label": "Personal Care",
+          "url": "/pages/personalcare",
+          "children": [
+            {
+              "label": "Foot Care",
+              "url": "/collections/personal-care-foot-care"
+            },
+            {
+              "label": "Hair Care",
+              "url": "/collections/personal-care-hair-care"
+            },
+            {
+              "label": "Oral Care",
+              "url": "/collections/personal-care-oral-care"
+            },
+            {
+              "label": "Skin Care",
+              "url": "/collections/personal-care-skin-care"
+            }
+          ]
+        },
+        {
+          "label": "Sea Moss",
+          "url": "/collections/health-wellness-sea-moss"
+        },
+        {
+          "label": "Shea Butter",
+          "url": "/collections/health-wellness-shea-butter"
+        },
+        {
+          "label": "Toothpaste & Dental",
+          "url": "/collections/health-wellness-toothpaste-dental"
+        },
+        {
+          "label": "Turmeric",
+          "url": "/collections/health-wellness-turmeric"
+        }
+      ]
+    },
+    {
+      "label": "Home & Living",
+      "url": "/pages/homeandliving",
+      "children": [
+        {
+          "label": "Shop All Home & Living",
+          "url": "/collections/shop-all-home-living"
+        },
+        {
+          "label": "Blankets & Throws",
+          "url": "/collections/home-living-blankets-throws"
+        },
+        {
+          "label": "Cleaning Supplies",
+          "url": "/pages/cleaningsupplies",
+          "children": [
+            {
+              "label": "Vacuum Cleaner Bags",
+              "url": "/collections/cleaning-supplies-vacuum-cleaner-bags"
+            }
+          ]
+        },
+        {
+          "label": "Furniture",
+          "url": "/collections/shop-all-furniture",
+          "children": [
+            {
+              "label": "Massage Chairs",
+              "url": "/collections/massage-chairs"
+            }
+          ]
+        },
+        {
+          "label": "Home Fragrance",
+          "url": "/pages/collections-home-fragrance",
+          "children": [
+            {
+              "label": "Air Fresheners",
+              "url": "/collections/home-fragrance-air-fresheners"
+            }
+          ]
+        },
+        {
+          "label": "Kitchen & Dining",
+          "url": "/collections/shop-all-kitchen-dining",
+          "children": [
+            {
+              "label": "Bowls",
+              "url": "/collections/kitchen-dining-bowls"
+            },
+            {
+              "label": "Drinkware Accessories",
+              "url": "/collections/home-living-drinkware-accessories"
+            },
+            {
+              "label": "Food Mixers & Blenders",
+              "url": "/collections/kitchen-dining-food-mixers-blenders"
+            },
+            {
+              "label": "Food Storage & Containers",
+              "url": "/collections/home-living-food-storage-containers"
+            },
+            {
+              "label": "Grilling Accessories",
+              "url": "/collections/kitchen-dining-grilling-accessories"
+            },
+            {
+              "label": "Kitchen Tools & Gadgets",
+              "url": "/collections/home-living-kitchen-tools-gadgets"
+            },
+            {
+              "label": "Tableware",
+              "url": "/collections/kitchen-dining-tableware"
+            }
+          ]
+        },
+        {
+          "label": "Light Bulbs",
+          "url": "/collections/home-living-light-bulbs"
+        },
+        {
+          "label": "Seasonal & Holiday Decor",
+          "url": "/pages/seasonalandholidaydecor",
+          "children": [
+            {
+              "label": "Christmas",
+              "url": "/collections/seasonal-holiday-decor-christmas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Home Improvement",
+      "url": "/pages/homeimprovement",
+      "children": [
+        {
+          "label": "Shop All Home Improvement",
+          "url": "/collections/shop-all-home-improvement"
+        },
+        {
+          "label": "Bathroom Hardware",
+          "url": "/collections/home-improvement-bathroom-hardware"
+        },
+        {
+          "label": "Water Filtration",
+          "url": "/collections/home-improvement-water-filtration"
+        },
+        {
+          "label": "Outdoor Power Equipment Accessories",
+          "url": "/collections/outdoor-power-equipment-accessories"
+        }
+      ]
+    },
+    {
+      "label": "Office & School Supplies",
+      "url": "/pages/officeschoolsupplies",
+      "children": [
+        {
+          "label": "Shop All Office & School Supplies",
+          "url": "/collections/shop-all-office-school-supplies"
+        },
+        {
+          "label": "Office Supplies",
+          "url": "/pages/officesupplies",
+          "children": [
+            {
+              "label": "Bank Bags & Money Bags",
+              "url": "/collections/office-school-supplies-bank-bags-money-bags"
+            },
+            {
+              "label": "Notebooks",
+              "url": "/collections/office-supplies-notebooks"
+            },
+            {
+              "label": "Paper Clips, Binder Clips & Fasteners",
+              "url": "/collections/office-supplies-paper-clips-binder-clips-fasteners"
+            },
+            {
+              "label": "Paper Handling",
+              "url": "/collections/office-supplies-paper-handling"
+            },
+            {
+              "label": "Photo Paper",
+              "url": "/collections/office-supplies-photo-paper"
+            },
+            {
+              "label": "Printer Ink & Toner",
+              "url": "/collections/office-school-supplies-printer-ink-toner"
+            },
+            {
+              "label": "Writing Supplies",
+              "url": "/collections/office-supplies-writing-supplies"
+            }
+          ]
+        },
+        {
+          "label": "School Supplies",
+          "url": "/pages/schoolsupplies",
+          "children": [
+            {
+              "label": "Lunch Bags & Lunch Boxes",
+              "url": "/collections/school-supplies-lunch-bags-lunch-boxes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Party Supplies",
+      "url": "/pages/party-supplies-birthday-decorations-balloons-banners-party-decor",
+      "children": [
+        {
+          "label": "Shop All Party Supplies",
+          "url": "/collections/shop-all-party-supplies"
+        },
+        {
+          "label": "Costume Accessories",
+          "url": "/collections/party-supplies-costume-accessories"
+        }
+      ]
+    },
+    {
+      "label": "Pet Supplies",
+      "url": "/pages/petsupplies",
+      "children": [
+        {
+          "label": "Shop All Pet Supplies",
+          "url": "/collections/shop-all-pet-supplies"
+        },
+        {
+          "label": "Dog Supplies",
+          "url": "/collections/dog-supplies",
+          "children": [
+            {
+              "label": "Dog Goggles",
+              "url": "/collections/dog-supplies-dog-goggles"
+            },
+            {
+              "label": "Dog Harnesses",
+              "url": "/collections/dog-harnesses"
+            },
+            {
+              "label": "Dog Kennels",
+              "url": "/collections/dog-kennels"
+            },
+            {
+              "label": "Dog Toys",
+              "url": "/collections/dog-supplies-dog-toys"
+            }
+          ]
+        },
+        {
+          "label": "Pet Clothing",
+          "url": "/collections/pet-supplies-pet-clothing"
+        }
+      ]
+    },
+    {
+      "label": "Plants",
+      "url": "/pages/plants",
+      "children": [
+        {
+          "label": "Annuals",
+          "url": "/collections/plants-annuals"
+        },
+        {
+          "label": "Perennials",
+          "url": "/collections/plants-perennials"
+        }
+      ]
+    },
+    {
+      "label": "Pre-owned Items",
+      "url": "/pages/preowneditems",
+      "children": [
+        {
+          "label": "Shop All Pre-owned Items",
+          "url": "/collections/shop-all-pre-owned-items"
+        },
+        {
+          "label": "Music & Cassettes",
+          "url": "/collections/pre-owned-items-music-cassettes"
+        },
+        {
+          "label": "Pre-owned Clothing",
+          "url": "/pages/pre-owned-clothing-thrifted-clothing-vintage-second-hand-clothes-for-women-men",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/shop-all-pre-owned-boys-clothing"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/shop-all-pre-owned-mens-clothing"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/shop-all-pre-owned-girls-clothing"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/shop-all-pre-owned-womens-clothing"
+            }
+          ]
+        },
+        {
+          "label": "Pre-owned Electronics",
+          "url": "/collections/pre-owned-electronics",
+          "children": [
+            {
+              "label": "Microphones",
+              "url": "/collections/pre-owned-items-microphones"
+            }
+          ]
+        },
+        {
+          "label": "Pre-owned Handbags & Purses",
+          "url": "/collections/pre-owned-items-pre-owned-handbags-purses"
+        },
+        {
+          "label": "Pre-owned Shoes",
+          "url": "/pages/preownedshoes",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/pre-owned-items-sneakers-boys"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/pre-owned-items-women-shoes"
+            }
+          ]
+        },
+        {
+          "label": "Pre-owned Video Games, Consoles & Accessories",
+          "url": "/collections/pre-owned-items-video-games-consoles-accessories"
+        }
+      ]
+    },
+    {
+      "label": "Services",
+      "url": "/pages/services",
+      "children": [
+        {
+          "label": "Assembly",
+          "url": "/pages/assembly"
+        },
+        {
+          "label": "Car Battery Disposal & Recycling",
+          "url": "/products/car-battery-disposal-recycling-pickup-service"
+        },
+        {
+          "label": "Custom Printing",
+          "url": "/pages/custom-printing-services",
+          "children": [
+            {
+              "label": "DTF Transfers",
+              "url": "/collections/dtf-transfers-gang-sheets"
+            }
+          ]
+        },
+        {
+          "label": "Fence Repair/Installation",
+          "url": "/pages/fence-repair-installation"
+        },
+        {
+          "label": "Garage Organization",
+          "url": "/pages/garage-organization"
+        },
+        {
+          "label": "Grocery Pickup & Delivery",
+          "url": "/pages/grocery-pickup-delivery"
+        },
+        {
+          "label": "Interior Painting",
+          "url": "/pages/interior-painting"
+        },
+        {
+          "label": "Lawn Care",
+          "url": "/pages/lawncare",
+          "children": [
+            {
+              "label": "Mowing",
+              "url": "/collections/lawn-care-mowing"
+            }
+          ]
+        },
+        {
+          "label": "Mobile Barbering (Residential, Office)",
+          "url": "/pages/barbering"
+        },
+        {
+          "label": "Moving",
+          "url": "/pages/moving-services"
+        },
+        {
+          "label": "Pest Control (Residential)",
+          "url": "/pages/pest-control-services",
+          "children": [
+            {
+              "label": "Ant Control",
+              "url": "/products/pest-gone-ant-control-extermination-service"
+            }
+          ]
+        },
+        {
+          "label": "Pet Transportation",
+          "url": "/pages/pet-transportation"
+        },
+        {
+          "label": "Roadside Assistance",
+          "url": "/pages/roadsideassistance",
+          "children": [
+            {
+              "label": "Car Battery Jump Start",
+              "url": "/collections/service-car-battery-jump-start-sugar-land"
+            }
+          ]
+        },
+        {
+          "label": "Web Design",
+          "url": "/pages/web-design",
+          "children": [
+            {
+              "label": "Landing Page",
+              "url": "/products/web-design-landing-page"
+            },
+            {
+              "label": "Business Website",
+              "url": "/products/web-design-business-website"
+            },
+            {
+              "label": "Shopify Store",
+              "url": "/products/web-design-shopify-store"
+            },
+            {
+              "label": "Website Redesign",
+              "url": "/products/web-design-website-redesign"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Toys & Games",
+      "url": "/pages/toysandgames",
+      "children": [
+        {
+          "label": "Shop All Toys & Games",
+          "url": "/collections/shop-all-toys-games"
+        },
+        {
+          "label": "Action & Toy Figures",
+          "url": "/collections/action-toy-figures"
+        },
+        {
+          "label": "Toy Cars & Trucks",
+          "url": "/collections/toy-cars-trucks"
+        },
+        {
+          "label": "Toy Vehicle Track Sets",
+          "url": "/collections/toy-vehicle-track-sets"
+        },
+        {
+          "label": "Building Sets",
+          "url": "/collections/toy-building-sets"
+        }
+      ]
+    },
+    {
+      "label": "Online Dollar Store",
+      "url": "/pages/onlinedollarstore",
+      "children": [
+        {
+          "label": "Shop All Online Dollar Store",
+          "url": "/collections/shop-all-online-dollar-store"
+        },
+        {
+          "label": "Cleaners",
+          "url": "/collections/dollar-forest-cleaners-all-purpose-cleaners"
+        },
+        {
+          "label": "Fashion (Men)",
+          "url": "/collections/online-dollar-store-mens-clothing",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/online-dollar-store-mens-clothing"
+            }
+          ]
+        },
+        {
+          "label": "Seasonal & Holiday",
+          "url": "/collections/online-dollar-store-seasonal-holiday",
+          "children": [
+            {
+              "label": "Christmas Accessories",
+              "url": "/collections/online-dollar-store-christmas-accessories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Online Flea Market",
+      "url": "/pages/onlinefleamarket",
+      "children": [
+        {
+          "label": "Clothing",
+          "url": "/pages/onlinefleamarketclothing",
+          "children": [
+            {
+              "label": "Women",
+              "url": "/collections/online-flea-market-clothing-women"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/online-flea-market-clothing-men"
+            },
+            {
+              "label": "Boys",
+              "url": "/collections/online-flea-market-clothing-boys"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/online-flea-market-clothing-girls"
+            }
+          ]
+        },
+        {
+          "label": "Music & Cassettes",
+          "url": "/collections/online-flea-market-music-cassettes"
+        },
+        {
+          "label": "Shoes",
+          "url": "/collections/online-flea-market-shoes",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/online-flea-market-boys-shoes"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/online-flea-market-girls-shoes"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/online-flea-market-mens-shoes"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/online-flea-market-womens-shoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Online Garage Sale",
+      "url": "/pages/onlinegaragesale",
+      "children": [
+        {
+          "label": "Shop All Online Garage Sale",
+          "url": "/collections/shop-all-online-garage-sale"
+        },
+        {
+          "label": "Clothing",
+          "url": "/pages/online-garage-sale-clothing-affordable-pre-owned-fashion",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/online-garage-sale-boys-clothing"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/online-garage-sale-girls-clothing"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/online-garage-sale-mens-clothing"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/online-garage-sale-womens-clothing"
+            }
+          ]
+        },
+        {
+          "label": "Hats & Caps",
+          "url": "/collections/online-garage-sale-hats-caps"
+        },
+        {
+          "label": "Home Decor & Collectibles",
+          "url": "/collections/garage-sale-home-decor-collectibles"
+        },
+        {
+          "label": "Kitchen & Dinning",
+          "url": "/collections/online-garage-sale-kitchen-dining"
+        },
+        {
+          "label": "Music & Cassettes",
+          "url": "/collections/online-garage-sale-music-cassettes"
+        },
+        {
+          "label": "Seasonal & Holiday Decorations",
+          "url": "/collections/garage-sale-seasonal-holiday-decorations"
+        },
+        {
+          "label": "Shoes",
+          "url": "/pages/onlinegaragesaleshoes",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/garage-sale-boys-shoes"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/garage-sale-girls-shoes"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/garage-sale-mens-shoes"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/garage-sale-womens-shoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Online Ice Cream Truck",
+      "url": "/collections/online-ice-cream-truck"
+    },
+    {
+      "label": "Online Penny Store",
+      "url": "/collections/online-penny-store",
+      "children": [
+        {
+          "label": "Shop All Online Penny Store",
+          "url": "/collections/online-penny-store"
+        },
+        {
+          "label": "Bath & Body",
+          "url": "/collections/online-penny-store-bath-body"
+        },
+        {
+          "label": "Candy",
+          "url": "/collections/online-penny-store-candy"
+        },
+        {
+          "label": "Cleaning & Storage",
+          "url": "/collections/online-penny-store-cleaning-storage"
+        },
+        {
+          "label": "Fashion (Boys)",
+          "url": "/collections/online-penny-store-fashion-boys"
+        },
+        {
+          "label": "Fashion (Girls)",
+          "url": "/collections/online-penny-store-fashion-girls"
+        },
+        {
+          "label": "Fashion (Men)",
+          "url": "/collections/online-penny-store-fashion-men"
+        },
+        {
+          "label": "Fashion (Women)",
+          "url": "/collections/online-penny-store-fashion-women"
+        },
+        {
+          "label": "Home & Living",
+          "url": "/collections/online-penny-store-home-living"
+        },
+        {
+          "label": "Office & School Supplies",
+          "url": "/collections/online-penny-store-office-school-supplies"
+        },
+        {
+          "label": "Pet Supplies",
+          "url": "/collections/online-penny-store-pet-supplies"
+        },
+        {
+          "label": "Toys & Games",
+          "url": "/collections/online-penny-store-toys-games"
+        }
+      ]
+    },
+    {
+      "label": "Online Thrift Store",
+      "url": "/pages/onlinethriftstore",
+      "children": [
+        {
+          "label": "Clothing",
+          "url": "/pages/online-thrift-store-clothing-affordable-pre-owned-fashion",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/thrift-store-boys-clothing"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/thrift-store-girls-clothing"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/thrift-store-mens-clothing"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/thrift-store-womens-clothing"
+            }
+          ]
+        },
+        {
+          "label": "Mugs",
+          "url": "/collections/thrift-store-mugs"
+        },
+        {
+          "label": "Music & Cassettes",
+          "url": "/collections/thrift-store-music-cassettes"
+        },
+        {
+          "label": "Shoes",
+          "url": "/pages/online-thrift-store-shoes",
+          "children": [
+            {
+              "label": "Women's",
+              "url": "/collections/thrift-store-womens-shoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Blog",
+      "url": "/blogs/news"
+    },
+    {
+      "label": "Broadcast Yourself",
+      "url": "https://haggle-goods-broadcast.cabledflare.chatgpt.site"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/pages/contact"
+    },
+    {
+      "label": "Entrepreneur Marketplace",
+      "url": "/pages/entrepreneur-marketplace-small-business-directory",
+      "children": [
+        {
+          "label": "List Your Business FREE",
+          "url": "/pages/list-your-business-free-entrepreneur-marketplace"
+        },
+        {
+          "label": "Golden Glow Body Oils",
+          "url": "/pages/golden-glow-body-oils"
+        },
+        {
+          "label": "entrepreneur business website",
+          "url": "/pages/entrepreneur-business-website"
+        },
+        {
+          "label": "peace on earth apparel",
+          "url": "/pages/peace-on-earth-apparel"
+        },
+        {
+          "label": "tsp health",
+          "url": "/pages/tsp-health"
+        },
+        {
+          "label": "ai beginnings",
+          "url": "/pages/ai-beginnings"
+        },
+        {
+          "label": "ambivert clothing brand",
+          "url": "/pages/ambivert-clothing-brand"
+        },
+        {
+          "label": "atpancu",
+          "url": "/pages/atpancu"
+        },
+        {
+          "label": "Travelcetera",
+          "url": "/pages/travelcetera"
+        }
+      ]
+    },
+    {
+      "label": "Entrepreneurs Network (Forum)",
+      "url": "https://haggle-goods-community.cabledflare.chatgpt.site"
+    },
+    {
+      "label": "Haggle Gives Back",
+      "url": "/collections/free-stuff",
+      "children": [
+        {
+          "label": "Donate Items",
+          "url": "/pages/haggle-gives-back-donate-items"
+        },
+        {
+          "label": "Fashion (Boys)",
+          "url": "/collections/haggle-gives-back-fashion-boys",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/haggle-gives-back-fashion-boys-clothing"
+            },
+            {
+              "label": "Fragrance",
+              "url": "/collections/haggle-gives-back-fashion-boys-fragrance"
+            },
+            {
+              "label": "Shoes",
+              "url": "/collections/haggle-gives-back-fashion-boys-shoes"
+            },
+            {
+              "label": "Sunglasses",
+              "url": "/collections/haggle-gives-back-fashion-boys-sunglasses"
+            },
+            {
+              "label": "Watches",
+              "url": "/collections/haggle-gives-back-fashion-boys-watches"
+            }
+          ]
+        },
+        {
+          "label": "Fashion (Girls)",
+          "url": "/collections/haggle-gives-back-fashion-girls",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/haggle-gives-back-fashion-girls-clothing"
+            },
+            {
+              "label": "Fragrance",
+              "url": "/collections/haggle-gives-back-fashion-girls-fragrance"
+            },
+            {
+              "label": "Shoes",
+              "url": "/collections/haggle-gives-back-fashion-girls-shoes"
+            },
+            {
+              "label": "Sunglasses",
+              "url": "/collections/haggle-gives-back-fashion-girls-sunglasses"
+            },
+            {
+              "label": "Watches",
+              "url": "/collections/haggle-gives-back-fashion-girls-watches"
+            }
+          ]
+        },
+        {
+          "label": "Fashion (Men)",
+          "url": "/collections/haggle-gives-back-fashion-men",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/haggle-gives-back-fashion-men-clothing"
+            },
+            {
+              "label": "Fragrance",
+              "url": "/collections/haggle-gives-back-fashion-men-fragrance"
+            },
+            {
+              "label": "Shoes",
+              "url": "/collections/haggle-gives-back-fashion-men-shoes"
+            },
+            {
+              "label": "Sunglasses",
+              "url": "/collections/haggle-gives-back-fashion-men-sunglasses"
+            },
+            {
+              "label": "Watches",
+              "url": "/collections/haggle-gives-back-fashion-men-watches"
+            }
+          ]
+        },
+        {
+          "label": "Fashion (Women)",
+          "url": "/collections/haggle-gives-back-fashion-women",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/haggle-gives-back-fashion-women-clothing"
+            },
+            {
+              "label": "Fragrance",
+              "url": "/collections/haggle-gives-back-fashion-women-fragrance"
+            },
+            {
+              "label": "Shoes",
+              "url": "/collections/haggle-gives-back-fashion-women-shoes"
+            },
+            {
+              "label": "Sunglasses",
+              "url": "/collections/haggle-gives-back-fashion-women-sunglasses"
+            },
+            {
+              "label": "Watches",
+              "url": "/collections/haggle-gives-back-fashion-women-watches"
+            }
+          ]
+        },
+        {
+          "label": "Hygiene Care Packages",
+          "url": "/collections/haggle-gives-back-hygiene-care-packages",
+          "children": [
+            {
+              "label": "Boys",
+              "url": "/collections/haggle-gives-back-hygiene-care-packages-boys"
+            },
+            {
+              "label": "Girls",
+              "url": "/collections/haggle-gives-back-hygiene-care-packages-girls"
+            },
+            {
+              "label": "Men",
+              "url": "/collections/haggle-gives-back-hygiene-care-packages-men"
+            },
+            {
+              "label": "Women",
+              "url": "/collections/haggle-gives-back-hygiene-care-packages-women"
+            }
+          ]
+        },
+        {
+          "label": "Money Pot",
+          "url": "/pages/haggle-gives-back-money-pot",
+          "children": [
+            {
+              "label": "Money Pot",
+              "url": "/pages/haggle-gives-back-money-pot"
+            },
+            {
+              "label": "Request Assistance",
+              "url": "/pages/haggle-gives-back-money-pot-request"
+            },
+            {
+              "label": "Support the Money Pot",
+              "url": "/pages/haggle-gives-back-money-pot-contribute"
+            }
+          ]
+        },
+        {
+          "label": "One-Night Hotel Stay",
+          "url": "/pages/haggle-gives-back-one-night-hotel-stay"
+        },
+        {
+          "label": "Pre-owned Items",
+          "url": "/collections/free-stuff-pre-owned-items",
+          "children": [
+            {
+              "label": "Clothing",
+              "url": "/collections/free-stuff-pre-owned-clothing"
+            }
+          ]
+        },
+        {
+          "label": "Vehicles",
+          "url": "/collections/haggle-gives-back-vehicles",
+          "children": [
+            {
+              "label": "Cars",
+              "url": "/pages/2013-dodge-avenger-giveaway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Join the Team",
+      "url": "/pages/join-the-team"
+    },
+    {
+      "label": "Shop By City",
+      "url": "/pages/shop-by-city",
+      "children": [
+        {
+          "label": "Atlanta, GA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#atlanta-ga",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-atlanta-ga-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-atlanta-ga-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-atlanta-ga-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-atlanta-ga-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-atlanta-ga-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-atlanta-ga"
+            }
+          ]
+        },
+        {
+          "label": "Austin, TX",
+          "url": "https://hagglegoods.store/pages/shop-by-city#austin-tx",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-austin-tx-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-austin-tx-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-austin-tx-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-austin-tx-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-austin-tx-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-austin-tx"
+            }
+          ]
+        },
+        {
+          "label": "Baltimore, MD",
+          "url": "https://hagglegoods.store/pages/shop-by-city#baltimore-md",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-baltimore-md-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-baltimore-md-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-baltimore-md-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-baltimore-md-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-baltimore-md-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-baltimore-md"
+            }
+          ]
+        },
+        {
+          "label": "Boston, MA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#boston-ma",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-boston-ma-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-boston-ma-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-boston-ma-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-boston-ma-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-boston-ma-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-boston-ma"
+            }
+          ]
+        },
+        {
+          "label": "Charlotte, NC",
+          "url": "https://hagglegoods.store/pages/shop-by-city#charlotte-nc",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-charlotte-nc-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-charlotte-nc-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-charlotte-nc-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-charlotte-nc-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-charlotte-nc-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-charlotte-nc"
+            }
+          ]
+        },
+        {
+          "label": "Chicago, IL",
+          "url": "https://hagglegoods.store/pages/shop-by-city#chicago-il",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-chicago-il-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-chicago-il-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-chicago-il-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-chicago-il-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-chicago-il-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-chicago-il"
+            }
+          ]
+        },
+        {
+          "label": "Cleveland, OH",
+          "url": "https://hagglegoods.store/pages/shop-by-city#cleveland-oh",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-cleveland-oh-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-cleveland-oh-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-cleveland-oh-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-cleveland-oh-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-cleveland-oh-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-cleveland-oh"
+            }
+          ]
+        },
+        {
+          "label": "Dallas, TX",
+          "url": "https://hagglegoods.store/pages/shop-by-city#dallas-tx",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-dallas-tx-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-dallas-tx-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-dallas-tx-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-dallas-tx-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-dallas-tx-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-dallas-tx"
+            }
+          ]
+        },
+        {
+          "label": "Denver, CO",
+          "url": "https://hagglegoods.store/pages/shop-by-city#denver-co",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-denver-co-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-denver-co-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-denver-co-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-denver-co-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-denver-co-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-denver-co"
+            }
+          ]
+        },
+        {
+          "label": "Detroit, MI",
+          "url": "https://hagglegoods.store/pages/shop-by-city#detroit-mi",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-detroit-mi-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-detroit-mi-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-detroit-mi-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-detroit-mi-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-detroit-mi-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-detroit-mi"
+            }
+          ]
+        },
+        {
+          "label": "Houston, TX",
+          "url": "https://hagglegoods.store/pages/shop-by-city#houston-tx",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-houston-tx-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-houston-tx-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-houston-tx-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-houston-tx-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-houston-tx-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-houston-tx"
+            }
+          ]
+        },
+        {
+          "label": "LaPlace, LA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#laplace-la",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-laplace-la-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-laplace-la-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-laplace-la-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-laplace-la-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-laplace-la-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-laplace-la"
+            }
+          ]
+        },
+        {
+          "label": "Las Vegas, NV",
+          "url": "https://hagglegoods.store/pages/shop-by-city#las-vegas-nv",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-las-vegas-nv-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-las-vegas-nv-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-las-vegas-nv-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-las-vegas-nv-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-las-vegas-nv-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-las-vegas-nv"
+            }
+          ]
+        },
+        {
+          "label": "Los Angeles, CA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#los-angeles-ca",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-los-angeles-ca-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-los-angeles-ca-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-los-angeles-ca-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-los-angeles-ca-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-los-angeles-ca-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-los-angeles-ca"
+            }
+          ]
+        },
+        {
+          "label": "Miami, FL",
+          "url": "https://hagglegoods.store/pages/shop-by-city#miami-fl",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-miami-fl-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-miami-fl-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-miami-fl-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-miami-fl-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-miami-fl-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-miami-fl"
+            }
+          ]
+        },
+        {
+          "label": "Nashville, TN",
+          "url": "https://hagglegoods.store/pages/shop-by-city#nashville-tn",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-nashville-tn-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-nashville-tn-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-nashville-tn-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-nashville-tn-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-nashville-tn-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-nashville-tn"
+            }
+          ]
+        },
+        {
+          "label": "New Orleans, LA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#new-orleans-la",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-new-orleans-la-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-new-orleans-la-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-new-orleans-la-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-new-orleans-la-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-new-orleans-la-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-new-orleans-la"
+            }
+          ]
+        },
+        {
+          "label": "New York, NY",
+          "url": "https://hagglegoods.store/pages/shop-by-city#new-york-ny",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-new-york-ny-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-new-york-ny-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-new-york-ny-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-new-york-ny-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-new-york-ny-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-new-york-ny"
+            }
+          ]
+        },
+        {
+          "label": "Orlando, FL",
+          "url": "https://hagglegoods.store/pages/shop-by-city#orlando-fl",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-orlando-fl-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-orlando-fl-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-orlando-fl-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-orlando-fl-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-orlando-fl-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-orlando-fl"
+            }
+          ]
+        },
+        {
+          "label": "Philadelphia, PA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#philadelphia-pa",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-philadelphia-pa-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-philadelphia-pa-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-philadelphia-pa-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-philadelphia-pa-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-philadelphia-pa-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-philadelphia-pa"
+            }
+          ]
+        },
+        {
+          "label": "Phoenix, AZ",
+          "url": "https://hagglegoods.store/pages/shop-by-city#phoenix-az",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-phoenix-az-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-phoenix-az-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-phoenix-az-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-phoenix-az-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-phoenix-az-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-phoenix-az"
+            }
+          ]
+        },
+        {
+          "label": "Pittsburgh, PA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#pittsburgh-pa",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-pittsburgh-pa-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-pittsburgh-pa-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-pittsburgh-pa-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-pittsburgh-pa-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-pittsburgh-pa-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-pittsburgh-pa"
+            }
+          ]
+        },
+        {
+          "label": "San Antonio, TX",
+          "url": "https://hagglegoods.store/pages/shop-by-city#san-antonio-tx",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-san-antonio-tx-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-san-antonio-tx-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-san-antonio-tx-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-san-antonio-tx-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-san-antonio-tx-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-san-antonio-tx"
+            }
+          ]
+        },
+        {
+          "label": "San Diego, CA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#san-diego-ca",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-san-diego-ca-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-san-diego-ca-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-san-diego-ca-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-san-diego-ca-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-san-diego-ca-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-san-diego-ca"
+            }
+          ]
+        },
+        {
+          "label": "San Francisco, CA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#san-francisco-ca",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-san-francisco-ca-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-san-francisco-ca-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-san-francisco-ca-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-san-francisco-ca-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-san-francisco-ca-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-san-francisco-ca"
+            }
+          ]
+        },
+        {
+          "label": "Seattle, WA",
+          "url": "https://hagglegoods.store/pages/shop-by-city#seattle-wa",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-seattle-wa-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-seattle-wa-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-seattle-wa-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-seattle-wa-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-seattle-wa-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-seattle-wa"
+            }
+          ]
+        },
+        {
+          "label": "Sugar Land, TX",
+          "url": "https://hagglegoods.store/pages/shop-by-city#sugar-land-tx",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-sugar-land-tx-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-sugar-land-tx-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-sugar-land-tx-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-sugar-land-tx-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-sugar-land-tx-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-sugar-land-tx"
+            }
+          ]
+        },
+        {
+          "label": "Washington, DC",
+          "url": "https://hagglegoods.store/pages/shop-by-city#washington-dc",
+          "children": [
+            {
+              "label": "Apparel",
+              "url": "/collections/shop-by-city-washington-dc-apparel"
+            },
+            {
+              "label": "Souvenirs",
+              "url": "/collections/shop-by-city-washington-dc-souvenirs"
+            },
+            {
+              "label": "Gifts",
+              "url": "/collections/shop-by-city-washington-dc-gifts"
+            },
+            {
+              "label": "Keepsakes",
+              "url": "/collections/shop-by-city-washington-dc-keepsakes"
+            },
+            {
+              "label": "Hometown Merchandise",
+              "url": "/collections/shop-by-city-washington-dc-hometown-merchandise"
+            },
+            {
+              "label": "City Guide — Food, Places & Services",
+              "url": "/pages/city-guide-washington-dc"
+            }
+          ]
+        },
+        {
+          "label": "Request Your City",
+          "url": "https://hagglegoods.store/pages/contact"
+        }
+      ]
+    }
+  ]
+}
